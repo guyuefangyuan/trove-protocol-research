@@ -1,0 +1,24 @@
+[Unit]
+Description=Trove CN 1.0.1044 Dual-Protocol Research Server
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/trove-research/server
+Environment="PYTHONUTF8=1"
+Environment="TROVE_PRIMARY_SYNTH=1"
+Environment="TROVE_PROC_TERRAIN=1"
+Environment="TROVE_COMP40_FORMAT=1044"
+Environment="TROVE_PUBLIC_HOST=YOUR_SERVER_IP"
+Environment="TROVE_CN_LS_STRICT=1"
+Environment="TROVE_CN_LS_WA=1"
+Environment="TROVE_CN_LS_F5_MODE=0"
+Environment="TROVE_CN_GSCOMMON=1"
+Environment="TROVE_CN_GS_SYNTH=1"
+Environment="TROVE_CN_LP_MODE=safe1044"
+ExecStart=/usr/bin/python3 -u /opt/trove-research/server/trove_server_v26.py
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

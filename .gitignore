@@ -1,0 +1,41 @@
+# Python & Go caches / build outputs
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+rpc-server-go/bin/
+
+# Proprietary Trove client files & binaries
+*.exe
+*.dll
+*.tfa
+*.tfi
+*.bk2
+*.bik
+*.manifest
+Client*/
+
+# Raw packet captures, caches, saves, logs, and backups
+*.raw
+*.pcap
+*.pcapng
+*.pkl
+*.log
+*.log.*
+*.bak*
+server/data/player_saves/
+server/data/captured_aux_cache/
+server/data/world_edits/
+server/world_assets/
+server/world_assets_scraped/
+
+# Media, archives, secrets, and local IDE config
+*.zip
+*.7z
+*.rar
+*.mp4
+.env
+*.pem
+*.key
+.vscode/
+.idea/
