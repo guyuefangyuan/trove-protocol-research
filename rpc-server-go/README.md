@@ -1,4 +1,4 @@
-# troveserver — evidence-gated RPC server
+# 宝藏世界 Go 证据门禁 RPC 服务端原型（troveserver）
 
 一个用 Go 重写的 Trove RPC 服务端，规则**全部来自** `../docs/protocol-fixes/` 里的 61 篇协议审计记录
 （1.0.1110 客户端 IDA 取证，2026-09-15 ~ 09-17）。
