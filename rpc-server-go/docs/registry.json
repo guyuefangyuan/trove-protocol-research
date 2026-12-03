@@ -1,0 +1,578 @@
+[
+  {
+    "name": "AddGemStatBonus",
+    "transport": "legacy+framed",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "GEM_PROTOCOL_EVIDENCE_GATE_20260916.md",
+    "reason": "no authoritative stat-bonus contract"
+  },
+  {
+    "name": "Cancel",
+    "transport": "legacy",
+    "schema": "[]",
+    "gate": "one-way",
+    "doc": "LEGACY_CANCEL_ONEWAY_NOOP_20260916.md",
+    "reason": "0xA4A290 constructs an empty body; consumed as one-way no-op"
+  },
+  {
+    "name": "CancelFishing",
+    "transport": "legacy",
+    "schema": "[]",
+    "gate": "one-way",
+    "doc": "LEGACY_CANCEL_FISHING_ONEWAY_NOOP_20260917.md",
+    "reason": "0x7C3880 emits field-count 0 / body-length 0; consumed as one-way no-op"
+  },
+  {
+    "name": "CancelInteractionRPC",
+    "transport": "legacy+framed",
+    "schema": "[]",
+    "gate": "one-way",
+    "doc": "FRAMED_CANCEL_INTERACTION_ZERO_FIELD_GATE_20260917.md",
+    "reason": "verified zero-field cancellation signal; no acknowledgement"
+  },
+  {
+    "name": "CancelListingInternal",
+    "transport": "legacy",
+    "schema": "[opaque8, numeric]",
+    "gate": "implemented",
+    "doc": "MARKETPLACE_CORRELATION_LOCAL_INDEX_FIX_20260916.md",
+    "reason": "correlation token is not a durable id; the numeric is a client-local index resolved through an explicit mapping"
+  },
+  {
+    "name": "EnterAdventureMode",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "FINAL_REMAINING_LEGACY_AUDIT_20260915.md",
+    "reason": "framed lifecycle owns adventure mode entry"
+  },
+  {
+    "name": "EnterPortal",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "FINAL_REMAINING_LEGACY_AUDIT_20260915.md",
+    "reason": "framed lifecycle owns portal travel; no legacy field layout proven"
+  },
+  {
+    "name": "EquipAppearanceServer",
+    "transport": "legacy",
+    "schema": "[string]",
+    "gate": "reject",
+    "doc": "LEGACY_APPEARANCE_EVIDENCE_REFRESH_20260916.md",
+    "reason": "0x9DFB00 serialises one non-empty string path; ownership ledger and response unproven"
+  },
+  {
+    "name": "EquipCurrentMountMovementType",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "LEGACY_MOUNT_MOVEMENT_INPUT_GATE_20260916.md",
+    "reason": "movement selection and client-local presentation only"
+  },
+  {
+    "name": "EquippedModuleInventory",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "DECAY_RPC_INTERNAL_TAG_EVIDENCE_20260916.md",
+    "reason": "0x61C9A0 returns a name constant; no network constructor or dispatcher"
+  },
+  {
+    "name": "EquippingDecayableStack",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "DECAY_RPC_INTERNAL_TAG_EVIDENCE_20260916.md",
+    "reason": "internal event tag for local decayable-stack handling, not a client-authoritative wire transaction"
+  },
+  {
+    "name": "GemForge",
+    "transport": "legacy+framed",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "GEM_PROTOCOL_EVIDENCE_GATE_20260916.md",
+    "reason": "no forge contract or response payload"
+  },
+  {
+    "name": "GiveTo",
+    "transport": "legacy",
+    "schema": "[numeric, numeric, numeric, numeric, numeric]",
+    "gate": "implemented",
+    "doc": "LEGACY_INVENTORY_TRANSFER_METHOD_GATE_20260915.md",
+    "reason": "same five-field parser, name-bound so TakeFrom bodies cannot cross over"
+  },
+  {
+    "name": "InvitePlayerToPVPTeam",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "LEGACY_SOCIAL_PVP_MUTATION_DURABILITY_20260915.md",
+    "reason": "invitation state only; team membership owned by the framed backend"
+  },
+  {
+    "name": "JoinPlayer",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "server-to-client",
+    "doc": "FINAL_REMAINING_LEGACY_AUDIT_20260915.md",
+    "reason": "server-originated player join notification"
+  },
+  {
+    "name": "MoveGemUpgrade",
+    "transport": "legacy+framed",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "GEM_PROTOCOL_EVIDENCE_GATE_20260916.md",
+    "reason": "no authoritative move/upgrade contract"
+  },
+  {
+    "name": "OnBuy",
+    "transport": "legacy",
+    "schema": "[numeric]",
+    "gate": "implemented",
+    "doc": "ONBUY_LOCAL_INDEX_EVIDENCE_GATE_20260917.md",
+    "reason": "single numeric treated as durable listing id; local-index semantics unproven"
+  },
+  {
+    "name": "OnClaim",
+    "transport": "legacy",
+    "schema": "[string]",
+    "gate": "implemented",
+    "doc": "MARKETPLACE_ESCROW_ORDER_FIX_20260916.md",
+    "reason": "one string claim token"
+  },
+  {
+    "name": "OnClaimAll",
+    "transport": "legacy",
+    "schema": "[]",
+    "gate": "implemented",
+    "doc": "MARKETPLACE_ESCROW_ORDER_FIX_20260916.md",
+    "reason": "zero-field batch claim; one typed callback per row"
+  },
+  {
+    "name": "OnEnterWorld",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "server-to-client",
+    "doc": "FINAL_REMAINING_LEGACY_AUDIT_20260915.md",
+    "reason": "server-originated world entry notification"
+  },
+  {
+    "name": "OnInvited",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "server-to-client",
+    "doc": "LEGACY_SILENT_ROUTE_CONTEXT_GATE_20260915.md",
+    "reason": "constructed as a server notification and consumed by the client notification dispatcher"
+  },
+  {
+    "name": "OnJoinMember",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "server-to-client",
+    "doc": "LEGACY_REJECTION_ARGUMENT_READ_CLEANUP_20260915.md",
+    "reason": "server notification; inbound client request rejected"
+  },
+  {
+    "name": "OnJoinPVPResponse",
+    "transport": "legacy",
+    "schema": "[opaque8, opaque8, string, plain_uint32]",
+    "gate": "reject",
+    "doc": "SOCIAL_ON_JOIN_PVP_RESPONSE_SCHEMA_GATE_20260916.md",
+    "reason": "0x506520 serialises [opaque8, opaque8, string, plain uint32]; membership owned by framed state machine"
+  },
+  {
+    "name": "OnJoinWorld",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "server-to-client",
+    "doc": "FINAL_REMAINING_LEGACY_AUDIT_20260915.md",
+    "reason": "server-originated world join notification"
+  },
+  {
+    "name": "OnSell",
+    "transport": "legacy",
+    "schema": "[numeric, numeric, numeric]",
+    "gate": "implemented",
+    "doc": "MARKETPLACE_ESCROW_ORDER_FIX_20260916.md",
+    "reason": "same request schema as SellItem"
+  },
+  {
+    "name": "ReceiveItemRPCFromClient",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "LEGACY_SILENT_ROUTE_CONTEXT_GATE_20260915.md",
+    "reason": "component-202 framed transport is the only authoritative item path"
+  },
+  {
+    "name": "RepairGem",
+    "transport": "legacy+framed",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "GEM_PROTOCOL_EVIDENCE_GATE_20260916.md",
+    "reason": "registered and evidence-gated; no guessed repair or ACK"
+  },
+  {
+    "name": "RequestAdventure",
+    "transport": "legacy+framed",
+    "schema": "[string, opaque8]",
+    "gate": "reject",
+    "doc": "WORLD_REQUEST_ADVENTURE_ENTITY_SCHEMA_20260916.md",
+    "reason": "exact [string, opaque8] order from sub_BB0AF0; framed world-destination lifecycle owns adventure entry"
+  },
+  {
+    "name": "RequestApplyUnlockOptions",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "LEGACY_REQUEST_APPLY_UNLOCK_OPTIONS_EVIDENCE_GATE_20260916.md",
+    "reason": "lock-box UI flow only; no unlock transaction"
+  },
+  {
+    "name": "RequestBalanceUpdate",
+    "transport": "legacy+framed",
+    "component": 83,
+    "schema": "[]",
+    "gate": "one-way",
+    "doc": "ECONOMY_ARGUMENT_SCHEMA_GATE_20260915.md",
+    "reason": "empty request, kept one-way/fail-closed; no balance is fabricated"
+  },
+  {
+    "name": "RequestBomberRoyale",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "WORLD_SOCIAL_ARGUMENT_SCHEMA_GATE_20260915.md",
+    "reason": "no reliable 1.0.1110 request schema was available"
+  },
+  {
+    "name": "RequestBomberRoyaleSession",
+    "transport": "legacy",
+    "schema": "[]",
+    "gate": "reject",
+    "doc": "WORLD_SOCIAL_ARGUMENT_SCHEMA_GATE_20260915.md",
+    "reason": "constructor only initialises an empty body; no session mutation contract"
+  },
+  {
+    "name": "RequestClubHQOptOutStatus",
+    "transport": "legacy",
+    "schema": "[opaque8]",
+    "gate": "reject",
+    "doc": "WORLD_CLUB_HQ_OPTOUT_OPAQUE8_GATE_20260916.md",
+    "reason": "0x9A3430 serialises one opaque8 entity; no entitlement state or verified response exists"
+  },
+  {
+    "name": "RequestEntitlementRefresh",
+    "transport": "legacy+framed",
+    "component": 83,
+    "schema": "[opaque8, string, string]",
+    "gate": "one-way",
+    "doc": "ECONOMY_LEGACY_ENTITLEMENT_REFRESH_ONEWAY_20260916.md",
+    "reason": "0xC49DD0 writes [opaque8, string, string]; no dedicated response exists, so consume as one-way"
+  },
+  {
+    "name": "RequestImmediateRespawn",
+    "transport": "legacy+framed",
+    "schema": "[]",
+    "gate": "implemented",
+    "doc": "FRAMED_REQUEST_IMMEDIATE_RESPAWN_ZERO_FIELD_GATE_20260917.md",
+    "reason": "empty body; server-authoritative spawn restore plus vitals/position updates"
+  },
+  {
+    "name": "RequestPVPSession",
+    "transport": "legacy+framed",
+    "schema": "[]",
+    "gate": "reject",
+    "doc": "FRAMED_REQUEST_PVP_SESSION_ZERO_FIELD_GATE_20260916.md",
+    "reason": "0xBAB9E0 dispatches an empty request; no PVP session is created server-side"
+  },
+  {
+    "name": "RequestPaymentMethods",
+    "transport": "legacy+framed",
+    "component": 83,
+    "schema": "[]",
+    "gate": "implemented",
+    "doc": "ECONOMY_FRAMED_FAILURE_CALLBACK_20260916.md",
+    "reason": "empty MTXPaymentMethods object is a valid zero-method response"
+  },
+  {
+    "name": "RequestProductList",
+    "transport": "legacy+framed",
+    "component": 83,
+    "schema": "[string]",
+    "gate": "implemented",
+    "doc": "ECONOMY_LEGACY_PRODUCT_LIST_CALLBACK_20260916.md",
+    "reason": "one string; HandleProductBookResponse carries one type-4 starter catalogue payload"
+  },
+  {
+    "name": "RequestPurchase",
+    "transport": "legacy+framed",
+    "component": 83,
+    "schema": "[string, string, numeric]",
+    "gate": "implemented",
+    "doc": "ECONOMY_FRAMED_FAILURE_CALLBACK_20260916.md",
+    "reason": "valid request receives status-1 HandlePurchaseUpdate; no price, debit, order or entitlement"
+  },
+  {
+    "name": "RequestRedraw",
+    "transport": "legacy",
+    "schema": "[]",
+    "gate": "one-way",
+    "doc": "LEGACY_REQUEST_REDRAW_NOOP_FIX_20260916.md",
+    "reason": "0xDCF9C0 callback only sets a presentation dirty flag; zero-field one-way"
+  },
+  {
+    "name": "RequestRewards",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "FINAL_REMAINING_LEGACY_AUDIT_20260915.md",
+    "reason": "native request layout incomplete"
+  },
+  {
+    "name": "RequestSpecificWorld",
+    "transport": "legacy+framed",
+    "schema": "[opaque8]",
+    "gate": "reject",
+    "doc": "WORLD_REQUEST_SPECIFIC_WORLD_OPAQUE8_GATE_20260916.md",
+    "reason": "target is the type-3 eight-byte entity field, not a numeric world id; lifecycle owns selection"
+  },
+  {
+    "name": "RequestState",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "FINAL_REMAINING_LEGACY_AUDIT_20260915.md",
+    "reason": "native request layout incomplete"
+  },
+  {
+    "name": "RequestSteamPurchase",
+    "transport": "legacy+framed",
+    "component": 83,
+    "schema": "[string, string, opaque8, plain_uint32]",
+    "gate": "implemented",
+    "doc": "ECONOMY_COMPONENT_GATE_AND_STEAM_FAILURE_20260916.md",
+    "reason": "status-1 HandlePurchaseUpdate failure callback; no Steam order or authorization"
+  },
+  {
+    "name": "RequestSteamPurchaseCancel",
+    "transport": "legacy+framed",
+    "component": 83,
+    "schema": "[opaque8, opaque8, plain_uint32]",
+    "gate": "one-way",
+    "doc": "ECONOMY_LEGACY_STEAM_FINALIZE_CANCEL_ONEWAY_20260916.md",
+    "reason": "same native layout as finalize; consumed as one-way transport"
+  },
+  {
+    "name": "RequestSteamPurchaseFinalize",
+    "transport": "legacy+framed",
+    "component": 83,
+    "schema": "[opaque8, opaque8, plain_uint32]",
+    "gate": "one-way",
+    "doc": "ECONOMY_LEGACY_STEAM_FINALIZE_CANCEL_ONEWAY_20260916.md",
+    "reason": "0xC49D40 writes two type-3 fields then one type-1; server creates no Steam order to complete"
+  },
+  {
+    "name": "RequestStoreURL",
+    "transport": "legacy+framed",
+    "component": 83,
+    "schema": "[string]",
+    "gate": "implemented",
+    "doc": "ECONOMY_FRAMED_STORE_URL_CALLBACK_20260916.md",
+    "reason": "one string; HandleStoreURL replies only with an administrator-configured absolute HTTP(S) URL"
+  },
+  {
+    "name": "RequestSwitchCategory",
+    "transport": "legacy",
+    "schema": "[string]",
+    "gate": "one-way",
+    "doc": "LEGACY_REQUEST_SWITCH_CATEGORY_PRESENTATION_NOOP_20260916.md",
+    "reason": "one string, presentation-only; consumed without ACK"
+  },
+  {
+    "name": "RequestTransition",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "WORLD_SOCIAL_ARGUMENT_SCHEMA_GATE_20260915.md",
+    "reason": "left unchanged because no reliable 1.0.1110 request schema was available"
+  },
+  {
+    "name": "ReselectGemStats",
+    "transport": "legacy+framed",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "GEM_PROTOCOL_EVIDENCE_GATE_20260916.md",
+    "reason": "random pool and cost unproven"
+  },
+  {
+    "name": "RespondToPVPInvite",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "LEGACY_SOCIAL_PVP_MUTATION_DURABILITY_20260915.md",
+    "reason": "response requires a pending invitation; team creation stays framed-owned"
+  },
+  {
+    "name": "SellItem",
+    "transport": "legacy",
+    "schema": "[numeric, numeric, numeric]",
+    "gate": "implemented",
+    "doc": "MARKETPLACE_ESCROW_ORDER_FIX_20260916.md",
+    "reason": "verified [numeric, numeric, numeric] legacy request; escrows a server-owned item snapshot"
+  },
+  {
+    "name": "SwapAbilityInfo",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "SWAP_ABILITY_INFO_EVIDENCE_GATE_20260916.md",
+    "reason": "no request fields or loadout authorization"
+  },
+  {
+    "name": "SwappedDecayableStack",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "DECAY_RPC_INTERNAL_TAG_EVIDENCE_20260916.md",
+    "reason": "same internal helper at 0x8F5DD0 as EquippingDecayableStack; no durability or energy model exists"
+  },
+  {
+    "name": "TakeFrom",
+    "transport": "legacy",
+    "schema": "[numeric, numeric, numeric, numeric, numeric]",
+    "gate": "implemented",
+    "doc": "LEGACY_INVENTORY_TRANSFER_METHOD_GATE_20260915.md",
+    "reason": "verified five-field single-transfer parser; container/entity/slot/quantity checks"
+  },
+  {
+    "name": "UnequipAppearanceServer",
+    "transport": "legacy",
+    "schema": "[string]",
+    "gate": "reject",
+    "doc": "LEGACY_APPEARANCE_EVIDENCE_REFRESH_20260916.md",
+    "reason": "0x9E0080 serialises one string path; slot mapping and restore rules unproven"
+  },
+  {
+    "name": "UpdateFeaturedProduct",
+    "transport": "framed",
+    "component": 83,
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "ECONOMY_FRAMED_TRANSPORT_EVIDENCE_GATE_20260915.md",
+    "reason": "transport recognised; no verified product mutation"
+  },
+  {
+    "name": "Upgrade",
+    "transport": "legacy",
+    "schema": "[numeric]",
+    "alt": [
+      "[string]"
+    ],
+    "gate": "reject",
+    "doc": "LEGACY_UPGRADE_ARGUMENT_SCHEMA_GATE_20260915.md",
+    "reason": "two verified constructors (numeric serializer and string serializer); cost/mutation/response unproven"
+  },
+  {
+    "name": "UpgradeAllStats",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "UPGRADE_ALL_STATS_EVIDENCE_GATE_20260916.md",
+    "reason": "operation name only; no aggregate price or ACK"
+  },
+  {
+    "name": "UpgradeData",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "UPGRADE_DATA_EVIDENCE_GATE_20260916.md",
+    "reason": "data reference only; no field layout or table"
+  },
+  {
+    "name": "UpgradeGems",
+    "transport": "legacy+framed",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "GEM_PROTOCOL_EVIDENCE_GATE_20260916.md",
+    "reason": "native message type proven, request order and economy tables not"
+  },
+  {
+    "name": "UpgradeItem",
+    "transport": "legacy",
+    "schema": "[numeric, numeric, string, opaque8]",
+    "alt": [
+      "[numeric, numeric, numeric, opaque8, string, numeric]"
+    ],
+    "gate": "reject",
+    "doc": "LEGACY_UPGRADE_ARGUMENT_SCHEMA_GATE_20260915.md",
+    "reason": "two verified constructor shapes; cost, bounds, mutation and response unproven"
+  },
+  {
+    "name": "UpgradeNode",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "UPGRADE_NODE_EVIDENCE_GATE_20260916.md",
+    "reason": "name/data initialisation references only"
+  },
+  {
+    "name": "UpgradeSetBonuses",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "UPGRADE_SET_BONUSES_EVIDENCE_GATE_20260916.md",
+    "reason": "name/data object only; no serializer or catalogue"
+  },
+  {
+    "name": "UpgradeStat",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "UPGRADE_STAT_EVIDENCE_GATE_20260916.md",
+    "reason": "no serializer, cost table or persistence operation"
+  },
+  {
+    "name": "UpgradeTreeData",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "UPGRADE_TREE_DATA_EVIDENCE_GATE_20260916.md",
+    "reason": "name resolves as a data reference only"
+  },
+  {
+    "name": "giveitem",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "LEGACY_GIVEITEM_DEBUG_GATE_20260916.md",
+    "reason": "client-originated arbitrary grant; accepting it would bypass authoritative inventory"
+  },
+  {
+    "name": "inventory_transfermultipleitems",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "LEGACY_INVENTORY_MULTIPLE_ITEMS_DEBUG_GATE_20260916.md",
+    "reason": "evidence proves an input action (index 87), not a network RPC schema"
+  },
+  {
+    "name": "itemupgrade",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "UPGRADE_ITEMUPGRADE_EVIDENCE_GATE_20260916.md",
+    "reason": "no complete request serializer, cost rule or callback"
+  },
+  {
+    "name": "itemupgradepicknewstats",
+    "transport": "legacy",
+    "schema": "\u003cunverified\u003e",
+    "gate": "context-only",
+    "doc": "ITEMUPGRADE_PICK_NEW_STATS_EVIDENCE_GATE_20260916.md",
+    "reason": "selected-stat layout and reroll pool unproven"
+  }
+]

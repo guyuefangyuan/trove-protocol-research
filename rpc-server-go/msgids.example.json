@@ -1,0 +1,7 @@
+{
+  "_comment": "name -> legacy msgId. The audit records prove method names and argument schemas, not numeric dispatch ids, so this table must be filled from a capture or from the client's registration table before -transport=twn can route anything.",
+  "_example": {
+    "RequestProductList": 0,
+    "SellItem": 0
+  }
+}
