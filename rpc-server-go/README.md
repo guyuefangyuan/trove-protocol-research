@@ -1,71 +1,68 @@
-# troveserver — evidence-gated RPC server
+**English** | [简体中文](README.zh-CN.md)
 
-一个用 Go 重写的 Trove RPC 服务端，规则**全部来自** `../protocol-fixes/` 里的 61 篇协议审计记录
-（1.0.1110 客户端 IDA 取证，2026-09-15 ~ 09-17）。
+# troveserver — Evidence-Gated Go RPC Server
 
-它的目标不是"把功能做全"，而是把这些记录里**已经被证实的东西**写成可执行代码，
-并且让**没被证实的东西不可能被悄悄实现**。
+A Go implementation of a Trove RPC server whose routing, schemas, and security gates are derived **exclusively** from the 61 protocol audit reports in [`../docs/protocol-fixes/`](../docs/protocol-fixes/) (forensic IDA analysis of client `1.0.1110`, 2026-09-15 ~ 09-17).
 
+Its design goal is not to stub every possible gameplay feature, but to turn **empirically verified protocol behavior** into executable code while making it **structurally impossible for unverified handlers to silently accept malformed or speculative inputs**.
+
+```text
+70 routes = 14 implemented + 10 schema-validated rejections + 9 one-way consumers
+          + 32 context-only (no field parsing) + 5 server-to-client notifications (rejected)
 ```
-70 条路由 = 14 条真实实现 + 10 条 schema 通过后拒绝 + 9 条单向消费
-          + 32 条无 schema 只校验上下文 + 5 条服务端通知（拒收上报）
-```
 
-## 设计：四类门禁
+---
 
-每条路由在 `schema/registry.go` 里只允许落在五种行为之一。没有第六种。
+## Architecture: Five Strict Evidence Gates
 
-| Gate | 含义 | 记录依据 |
+Every route in `schema/registry.go` must belong to exactly one of five gate categories:
+
+| Gate | Behavior | Evidence Basis |
 |---|---|---|
-| `implemented` | schema 通过 → 执行**已证实**的服务端事务 | 有完整请求 + 状态机 + 回包证据 |
-| `reject` | schema 通过 → 回 `OnError(1)`（`00 02`） | 请求形状已证实，但费用/权限/回包未证实 |
-| `one-way` | schema 通过 → 静默消费，不回包 | 客户端构造器证明是空体或 fire-and-forget |
-| `context-only` | **不解析任何字段**，只校验上下文后拒绝 | 连字段布局都没证实 |
-| `server-to-client` | 客户端发来同名请求 → 直接拒收上报 | 这是服务端通知，不该由客户端发起 |
+| `implemented` | Schema passes -> executes verified server transaction | Complete request + state machine + response proof |
+| `reject` | Schema passes -> returns `OnError(1)` (`00 02`) | Request shape verified, but fee/auth/reply unverified |
+| `one-way` | Schema passes -> silently consumed, no reply | Client constructors confirm empty / fire-and-forget |
+| `context-only` | **Parses zero fields**, checks context only, then rejects | Even the argument layout is unverified |
+| `server-to-client` | Client sends notification name -> rejected immediately | Server-only push; never valid from client |
 
-`context-only` 这一档是关键：审计记录明确写了
-`LEGACY_REJECTION_ARGUMENT_READ_CLEANUP_20260915.md` ——
-在没有 schema 的路由上读字段，会把畸形输入变成默认零值，让日志**看起来像是读懂了**。
-所以这些路由连解码都不做。
+The `context-only` gate enforces `LEGACY_REJECTION_ARGUMENT_READ_CLEANUP_20260915.md`: reading unverified fields turns malformed input into default zero values and makes logs *appear* as though the server understood the message. These routes therefore skip decoding altogether.
 
-## 目录
+---
 
+## Directory Layout
+
+```text
+protocol/         Wire formats: field types, legacy message chains, framed envelopes, TWN frames
+schema/           Declarative table of all 70 routes (machine-readable form of the 61 audits)
+store/            Authoritative state: player, inventory & marketplace escrow FSM
+handlers/         14 implemented route handlers & gating helpers
+server/           Dispatch engine + TWN session loop (1 goroutine per conn, timeouts & limits)
+cmd/troveserver/  CLI supporting stdio / tcp / twn / dump modes
+cmd/twnprobe/     Diagnostic socket probe for calibrating msgIds in twn mode
+docs/             Auto-generated registry.json and SCHEMA.md
 ```
-protocol/     线格式：字段类型、legacy 消息链、framed 信封、TWN 帧
-schema/       70 条路由的声明表（61 篇文档的机器可读形态）
-store/        权威状态：玩家、库存、商城托管状态机
-handlers/     14 条 implemented 路由的具体实现 + 门禁工具
-server/       分发引擎 + TWN 会话层（一连接一协程，带超时与上限）
-cmd/troveserver/  CLI：stdio / tcp / twn / dump
-cmd/twnprobe/     诊断客户端：用真 socket 验证 twn 模式、标定 msgId
-docs/         自动生成的 registry.json 与 SCHEMA.md
-```
 
-## 快速开始
+---
 
-需要 Go 1.22+。本机 Go 在 `<TOOLS_DIR>\go`。
+## Quickstart
+
+Requires **Go 1.22+**.
 
 ```bash
-cd <WORKSPACE>/trove-rpc-server
+cd rpc-server-go
 
-export PATH="<TOOLS_DIR>/go/bin:$PATH"
-export GOCACHE="<TOOLS_DIR>/gocache"
-
-go test ./...          # 全部通过
-go build -o bin/troveserver.exe ./cmd/troveserver
+go test ./...
+go build -o bin/troveserver ./cmd/troveserver
 ```
 
-### 看注册表
-
+### Inspect the Route Registry
 ```bash
-./bin/troveserver.exe -transport=dump | head -40
+./bin/troveserver -transport=dump | head -40
 ```
+[`docs/SCHEMA.md`](docs/SCHEMA.md) renders the same registry in Markdown table form.
 
-`docs/SCHEMA.md` 是同一份数据生成的表格，适合直接读。
-
-### 用 stdio 驱动（最方便验证协议行为）
-
-每行一条命令，每行输出一条 JSON：
+### Drive via `stdio` (Easiest Protocol Verification)
+One command per line, one JSON result per line:
 
 ```bash
 printf '%s\n' \
@@ -73,7 +70,7 @@ printf '%s\n' \
 'fields RequestPurchase s:starter s:classes n:999' \
 'fields RequestAdventure n:7' \
 'fields giveitem' \
-| ./bin/troveserver.exe -transport=stdio 2>/dev/null
+| ./bin/troveserver -transport=stdio 2>/dev/null
 ```
 
 ```json
@@ -83,177 +80,117 @@ printf '%s\n' \
 {"outcome":"rejected","reason":"client-originated arbitrary grant; accepting it would bypass authoritative inventory"}
 ```
 
-命令语法：
-
-```
+Command syntax:
+```text
 fields <Method> [n:<int>] [u:<uint32>] [s:<text>] [o:<hex8>]
 legacy <Method> [bodyHex]
 framed <component> <Method> [argsHex]
 ```
 
-### 真帧
-
+### Live Framing Modes (`twn` & `tcp`)
 ```bash
-# 需要 name<->msgId 表（见下方"已知缺口"）
-./bin/troveserver.exe -transport=twn -listen :6560 -msgids msgids.json
+# Requires name <-> msgId mapping table (see Known Gaps below)
+./bin/troveserver -transport=twn -listen :6560 -msgids msgids.json
 
-# 简单长度前缀 TCP，给外部传输层用
-./bin/troveserver.exe -transport=tcp -listen :9000
+# Length-prefixed TCP mode for external transports
+./bin/troveserver -transport=tcp -listen :9000
 ```
 
-twn 模式的两个安全检查：
+Two built-in fail-closed safeguards in `twn` mode:
+- Refuses to start (`exit 2`) if `-msgids` contains **zero** valid mappings, avoiding silent unroutable servers.
+- Enforces an idle timeout (`-twn-timeout=2m` default) per connection so silent peers cannot leak goroutines.
 
-- `-msgids` 文件里**一条映射都没有**时直接拒绝启动（`exit 2`）。空表意味着每帧都
-  不可路由，静默启动只会让人以为服务端在跑。
-- 每条连接默认 `-twn-timeout=2m` 的空闲超时；一个连上却不说话的 peer 不会一直占
-  着协程。
-
-### 用真 socket 验证（不需要游戏客户端）
-
+### Socket Calibration Without a Game Client
 ```bash
-./bin/twnprobe.exe -addr 127.0.0.1:6560 -ids 1 -body 08011e
+./bin/twnprobe -addr 127.0.0.1:6560 -ids 1 -body 08011e
 # msgId=0x00000003 len=3 body=08011e
 
-./bin/twnprobe.exe -addr 127.0.0.1:6560 -ids 1 -compress   # 走 flag&1 的 zlib 路径
+./bin/twnprobe -addr 127.0.0.1:6560 -ids 1 -compress   # Exercises flag&1 zlib path
 ```
+`twnprobe` packs test `msgId`s into real TWN frames and prints returned `(msgId, len, body)` triples while the server logs unmapped incoming payloads to help populate `msgids.json`.
 
-`twnprobe` 是标定工具：把若干 msgId 打进一帧，把回来的每条消息按 `msgId/长度/body`
-打印出来。服务端日志也会把未映射的 msgId 连同 body 一起记下来，两边对照就能把
-`msgids.json` 填起来。
+---
 
-## 线格式（都有字节级证据）
+## Byte-Verified Wire Formats
 
-原生的类型标识由 `ECONOMY_FRAMED_NATIVE_TAG_AND_STEAM_COMPLETION_SCHEMA_20260916.md` 定死：
-`0x9BD3D0` 先 **ZigZag 编码类型号**，再写值。
+Native argument tags follow `ECONOMY_FRAMED_NATIVE_TAG_AND_STEAM_COMPLETION_SCHEMA_20260916.md`: `0x9BD3D0` writes the **ZigZag-encoded kind** followed by its payload:
 
-| kind | 含义 | 线上 tag | 值编码 |
+| kind | Meaning | Wire Tag | Payload Encoding |
 |---|---|---|---|
 | 0 | signed numeric | `00` | ZigZag + ULEB128 |
 | 1 | plain uint32 | `02` | ULEB128 |
-| 3 | eight raw bytes | `06` | 恰好 8 字节，**不当 id 解释** |
-| 4 | UTF-8 string | `08` | 长度 + 原始字节 |
+| 3 | eight raw bytes | `06` | Exact 8 bytes (**not** decoded as integer ID) |
+| 4 | UTF-8 string | `08` | Varint length + UTF-8 bytes |
 
-三条被文档原文引用的报文，现在由测试 `TestVerifiedByteExactBodies` 钉住：
+Three exact protocol payloads cited in the audit docs are locked down by `TestVerifiedByteExactBodies`:
 
-```
+```text
 OnError body              = 00 02                 (type 0, ZigZag(1))
 HandlePurchaseUpdate      = 08 03 20 02 1E        (type 4, len 3)
 HandlePaymentMethods      = 08 01 1E              (type 4, len 1)
 ```
 
-注意 `OnError` 是 **numeric(1)** 而不是 `UInt(1)`：`UInt(1)` 会编成 `02 01`，
-客户端不认。文档写的是 "`protocol.UInt(1)`, encoded as bytes `00 02`"，
-以字节为准。
+Note that `OnError` uses **`numeric(1)`** (`00 02`), *not* `UInt(1)` (`02 01`).
 
-TWN 帧（`protocol/twn.go`）：`[u32 len][u8 flag][AES-128-CFB]`，
-每方向一条连续 CFB 流，`flag&1` 走持久 zlib，明文末字节是 padding 长度、解压前先剥。
+**TWN Framing (`protocol/twn.go`)**: `[u32 len][u8 flag][AES-128-CFB]`, using one continuous CFB stream per direction, persistent zlib inflation when `flag & 1` is set, and stripping trailing padding (last plaintext byte) before zlib inflation:
+- **Complete per-frame zlib output**: avoids fixed-sleep partial reads that silently truncate multi-megabyte payloads, draining zlib until `blocked`.
+- **All-zero keepalive frames**: out-of-band keepalives neither advance cipher state nor emit plaintext.
+- **Hard anti-DoS bounds**: `MaxFrameSize = 8 MiB`, `MaxInflateBuffer = 64 MiB`, `MaxMessagesPerFrame = 4096`.
 
-帧层有两条**契约**，都是踩过坑之后钉下来的：
+---
 
-- **一帧返回它自己那段压缩字节解出的全部数据**。早期实现用固定 200µs 睡眠去等解压，
-  大载荷会被截成任意前缀返回，上层消息链随即静默丢掉尾巴。现在解压泵用
-  `blocked` 条件精确判断"没活了"，与帧大小无关。
-- **全零密文帧是带外 keepalive**：不推进 cipher 流、不产生明文。若把它当成加密帧推进状态，
-  后续帧会永久错位。
+## Implemented Routes
 
-另外 `MaxFrameSize = 8 MiB`、`MaxInflateBuffer = 64 MiB`、`MaxMessagesPerFrame = 4096`
-三个上限都是防"一个小帧撑爆内存/CPU"的硬边界，超了按协议违规断开。
-
-## 实现了什么
-
-| RPC | 行为 |
+| RPC | Behavior |
 |---|---|
-| `RequestProductList` | 回 `HandleProductBookResponse`，一个 type-4 产品书字节串（默认空书 `1E`，可用 `-product-book <hex>` 注入） |
-| `RequestPurchase` / `RequestSteamPurchase` | 回 status-1 `HandlePurchaseUpdate`；不扣费、不建单、不发权益 |
-| `RequestPaymentMethods` | 回空 `MTXPaymentMethods`（`08 01 1E`） |
-| `RequestStoreURL` | 只有管理员配了绝对 http(s) URL 才回；请求里的 URL 永不回声 |
-| `SellItem` / `OnSell` | 托管完整物品快照，`creating→active`；回 `OnAddListingSuccess [opaque8, string, string]` |
-| `OnBuy` | 预留行 → 扣 credits → 发物品 → 记订单；失败回 `OnPurchaseListingFailure` |
-| `OnClaim` / `OnClaimAll` | `sold→claimed` 并给卖家入账，逐行一个 typed 回调 |
-| `CancelListingInternal` | token 原样回声；numeric **只**通过显式 local-index 映射解析，没有映射就报失败 |
-| `TakeFrom` / `GiveTo` | 五字段单件转移，按方法名绑定（A 的 body 不能喂给 B） |
-| `RequestImmediateRespawn` | 服务端权威重生：回出生点、满血、清移动状态 |
+| `RequestProductList` | Replies `HandleProductBookResponse` with a type-4 product book (defaults to empty `1E`, configurable via `-product-book <hex>`) |
+| `RequestPurchase` / `RequestSteamPurchase` | Replies status-1 `HandlePurchaseUpdate`; performs no billing, order creation, or entitlement grant |
+| `RequestPaymentMethods` | Replies empty `MTXPaymentMethods` (`08 01 1E`) |
+| `RequestStoreURL` | Replies only if admin configures an absolute `http(s)` URL; client-supplied URLs are never echoed |
+| `SellItem` / `OnSell` | Escrows full item snapshot (`creating -> active`); replies `OnAddListingSuccess [opaque8, string, string]` |
+| `OnBuy` | Reserves listing -> deducts credits -> grants item -> records order; returns `OnPurchaseListingFailure` on error |
+| `OnClaim` / `OnClaimAll` | Transitions `sold -> claimed` and credits seller with per-listing typed callbacks |
+| `CancelListingInternal` | Echoes token verbatim; numeric IDs resolve only via explicit local-index map |
+| `TakeFrom` / `GiveTo` | Five-field single-item transfer bound strictly by method name |
+| `RequestImmediateRespawn` | Authoritative respawn: resets coordinates to spawn, restores full HP, clears movement state |
 
-商城状态机：`creating → active → sold → claimed`，`active → cancelled`。
-回滚用 `RunPlayerMutation` 快照，失败精确还原。
+Marketplace finite-state machine: `creating -> active -> sold -> claimed`, and `active -> cancelled`, backed by atomic `RunPlayerMutation` rollback snapshots.
 
-## 没做，而且故意没做
+---
 
-下面这些**不是遗漏**，是审计记录要求保持 fail-closed：
+## Intentionally Fail-Closed Routes
 
-- **升级 / 宝石**（`Upgrade`、`UpgradeItem`、`UpgradeGems`、`GemForge` …）：
-  请求形状部分证实，但费用表、随机池、持久化字段、成功回包都没证实。
-  `Upgrade`/`UpgradeItem` 接受两种已验证构造器形状，校验完就拒。
-- **世界/PVP 切换**（`RequestAdventure`、`RequestSpecificWorld`、`RequestPVPSession` …）：
-  归 framed world-destination 生命周期所有，legacy 路由不建世界状态。
-- **支付/Steam 订单**：本地没有订单可完成，`Finalize`/`Cancel` 只做单向消费。
-- **`giveitem` / `inventory_transfermultipleitems`**：客户端调试/输入动作，没有网络 schema。
-- **`OnInvited` / `OnEnterWorld` / `OnJoinWorld` / `OnJoinMember` / `JoinPlayer`**：
-  服务端通知，客户端发来一律拒收。
+These routes are **deliberately blocked** per the audit rules:
+- **Upgrades & Gems** (`Upgrade`, `UpgradeItem`, `UpgradeGems`, `GemForge`, ...): `Upgrade`/`UpgradeItem` validate two proven constructor shapes, then reject because fee tables, RNG pools, persistence fields, and success replies lack proof.
+- **World / PVP Switching** (`RequestAdventure`, `RequestSpecificWorld`, `RequestPVPSession`, ...): belongs to framed world-destination lifecycle; legacy routes do not mutate world state.
+- **Steam / Billing Finalization**: `Finalize` / `Cancel` are strictly one-way consumers with no local order completion.
+- **Debug / Input Grants** (`giveitem`, `inventory_transfermultipleitems`): client-side debug actions rejected on arrival.
+- **Server Notifications** (`OnInvited`, `OnEnterWorld`, `OnJoinWorld`, `OnJoinMember`, `JoinPlayer`): rejected if originated by a client.
 
-## 已知缺口（要和真客户端跑之前必须补）
+---
 
-1. **name ↔ msgId 表**。审计记录证实的是方法名和参数 schema，没有数值 msgId。
-   `-transport=twn` 因此要求 `-msgids msgids.json`（`{"SellItem": 12345}`），
-   没配、或配了但一条映射都没有，就拒绝启动而不是瞎猜。
-   `msgids.example.json` 是**注释模板**（`_` 开头的键被跳过），不含任何真实映射。
-   标定办法见上文 `twnprobe`：服务端日志会打印未映射 msgId 的 body，对照即可定位。
-2. **framed 信封排列**。文档只说 "component + method 名 + entity + typed args"，
-   没钉死字节顺序。实现集中在 `protocol/framed.go` 一个函数里，
-   拿到抓包后改一处即可，handler 不受影响。
-3. **版本差异**。61 篇记录基于 **1.0.1110**；国服是 **1.0.1044**。
-   两者的方法名与 schema 高度可能一致，但 VA 完全不同，
-   记录里的地址（`0x96B640`、`0xBB0AF0` …）在 1044 上不成立。
-4. **`RequestImmediateRespawn` 的组件更新方法名**。记录说"发送 vitals 和 position
-   组件更新"，但没给方法名。默认只做状态变更、不发包；
-   要用的话通过 `server_config` 的 `respawn.vitals_method` / `respawn.position_method` 指定。
+## Known Gaps (Required Before Connecting a Live Client)
 
-## 测试
+1. **`name <-> msgId` Mapping Table**: Audit docs verified method names and argument schemas, not numeric `msgId`s. `-transport=twn` therefore requires `-msgids msgids.json` (calibrated via `twnprobe`; `msgids.example.json` is an annotated template only).
+2. **Framed Envelope Byte Order**: Audits established `(component, method, entity, typed args)` semantics without locking exact wire field order; isolated cleanly inside `protocol/framed.go`.
+3. **Version Offsets (`1.0.1110` vs CN `1.0.1044`)**: Method names/schemas align closely across versions, whereas client virtual addresses (`0x96B640`, `0xBB0AF0`, ...) apply strictly to `1.0.1110`.
+4. **`RequestImmediateRespawn` Component Update Method Names**: Configurable via `server_config` (`respawn.vitals_method` / `respawn.position_method`); defaults to state update without synthetic packet emission.
 
-```
-go test ./... -race          # 全绿
-go vet ./...                 # 全绿
+---
+
+## Testing & Fuzzing
+
+```bash
+go test ./... -race
+go vet ./...
 ```
 
-当前语句覆盖率（`-coverpkg=./...` 口径）**76.0%**，各包：
+Previously measured statement coverage (`-coverpkg=./...`): **76.0%** overall (`protocol` 84.8%, `server` 83.8%, `schema` 73.6%, `store` 71.0%, `cmd/troveserver` 62.6%, `handlers` 48.5%).
 
-| 包 | 覆盖 |
-|---|---|
-| `protocol` | 84.8% |
-| `server` | 83.8% |
-| `schema` | 73.6% |
-| `store` | 71.0% |
-| `cmd/troveserver` | 62.6% |
-| `handlers` | 48.5%（其余分支经 `server` 间接覆盖） |
-
-覆盖的是**边界**而不是行数：
-
-- `protocol`：三条文档原文报文字节相等、ZigZag tag、四种类型往返、截断/越界/未知类型
-  全部报错；**TWN 帧层**覆盖 padding 全余数、跨帧 zlib、压缩帧解出多兆字节仍完整返回、
-  零帧 keepalive、超大帧/截断帧拒绝
-- `schema`：表自洽、≥60 条、27 条显式 schema 逐条钉死、`Upgrade`/`UpgradeItem` 双形状、component 83 绑定
-- `server`：未注册方法不执行、客户端不能发服务端通知、context-only 不解析字段、
-  9 组错误 schema 全部在 handler 之前被拒、商城全生命周期、token 回声、零字段门、framed 组件路由；
-  **TWN 会话**用 `net.Pipe` 跑完整链路（AES → 消息链 → msgId → 门禁 → 回包），
-  另加空闲超时、超大帧、截断帧、未映射 msgId 不中断连接
-- `store`：托管状态机、禁止自购、绑定物品不可挂单、local-index 映射必须显式、
-  `RunPlayerMutation` 精确回滚、堆叠拆合
-- `handlers`：五个 legacy 门禁助手、五字段转移的全部越界分支、typed 失败不叠加 OnError、
-  购买错误码表、`ProductBook` 任何异常都退化到空书
-- `cmd`：命令解析、TLV 收发、stdio 全流程 JSON、拒绝路径补 `OnError`、dump 结构
-
-### 模糊测试
-
-四个解码器都直接贴着 socket，因此"任意字节不 panic / 不挂死 / 不无限分配"是硬要求：
-
+Fuzz targets (~40M historical executions, catching `uint8` kind-truncation and overlong LEB128 acceptance):
 ```bash
 go test ./protocol -run=^$ -fuzz=FuzzDecodeFields -fuzztime=30s
 go test ./protocol -run=^$ -fuzz=FuzzSplitMessages -fuzztime=30s
 go test ./protocol -run=^$ -fuzz=FuzzSplitFramed  -fuzztime=30s
 go test ./protocol -run=^$ -fuzz=FuzzReadFrame    -fuzztime=30s
 ```
-
-已跑约 4000 万次执行。两条**已修**的问题就来自这里：
-
-- 非法的 kind 值（如 `ff 37 30`）经 `uint8` 截断后被当成合法类型 —— 现在先按 int64 校验；
-- 超长（overlong）LEB128 会被接受，同一数值有两种线上形态 —— 现在拒绝。
