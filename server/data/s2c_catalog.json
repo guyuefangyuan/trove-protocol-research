@@ -1,0 +1,2062 @@
+{
+  "generated_by": "build_s2c_catalog.py",
+  "assets_dir": "world_assets",
+  "files": [
+    {
+      "file": "adventure2_live_aux.raw",
+      "bytes": 1811413,
+      "frames": 737,
+      "complete": true,
+      "plain_bytes": 1813963,
+      "msg_count": 1196,
+      "zlib_errors": 0,
+      "top": [
+        {
+          "msgId": "0x0744d098",
+          "count": 542,
+          "total_bytes": 1789873,
+          "avg_bytes": 3302.3,
+          "max_bytes": 35666
+        },
+        {
+          "msgId": "0x0f1c50fa",
+          "count": 299,
+          "total_bytes": 10078,
+          "avg_bytes": 33.7,
+          "max_bytes": 126
+        },
+        {
+          "msgId": "0x0d5e6671",
+          "count": 282,
+          "total_bytes": 2811,
+          "avg_bytes": 10.0,
+          "max_bytes": 10
+        },
+        {
+          "msgId": "0x04fc4d4c",
+          "count": 71,
+          "total_bytes": 980,
+          "avg_bytes": 13.8,
+          "max_bytes": 18
+        },
+        {
+          "msgId": "0x054ac0c3",
+          "count": 1,
+          "total_bytes": 2,
+          "avg_bytes": 2.0,
+          "max_bytes": 2
+        },
+        {
+          "msgId": "0x0688c5f2",
+          "count": 1,
+          "total_bytes": 651,
+          "avg_bytes": 651.0,
+          "max_bytes": 651
+        }
+      ]
+    },
+    {
+      "file": "adventure2_live_primary.raw",
+      "bytes": 3078437,
+      "frames": 3969,
+      "complete": true,
+      "plain_bytes": 8808186,
+      "msg_count": 74720,
+      "zlib_errors": 0,
+      "top": [
+        {
+          "msgId": "0x0c814638",
+          "count": 37869,
+          "total_bytes": 1661951,
+          "avg_bytes": 43.9,
+          "max_bytes": 37724
+        },
+        {
+          "msgId": "0x06a9613b",
+          "count": 33923,
+          "total_bytes": 1608768,
+          "avg_bytes": 47.4,
+          "max_bytes": 121622
+        },
+        {
+          "msgId": "0x0460dfbc",
+          "count": 1407,
+          "total_bytes": 13862,
+          "avg_bytes": 9.9,
+          "max_bytes": 13
+        },
+        {
+          "msgId": "0x0c31a170",
+          "count": 1402,
+          "total_bytes": 3068606,
+          "avg_bytes": 2188.7,
+          "max_bytes": 102773
+        },
+        {
+          "msgId": "0x0e3e4612",
+          "count": 42,
+          "total_bytes": 888351,
+          "avg_bytes": 21151.2,
+          "max_bytes": 35810
+        },
+        {
+          "msgId": "0x08a6c239",
+          "count": 28,
+          "total_bytes": 507155,
+          "avg_bytes": 18112.7,
+          "max_bytes": 156560
+        },
+        {
+          "msgId": "0x0aa401b5",
+          "count": 18,
+          "total_bytes": 90,
+          "avg_bytes": 5.0,
+          "max_bytes": 5
+        },
+        {
+          "msgId": "0x0c0f1766",
+          "count": 16,
+          "total_bytes": 2511,
+          "avg_bytes": 156.9,
+          "max_bytes": 305
+        },
+        {
+          "msgId": "0x0bcdac2c",
+          "count": 4,
+          "total_bytes": 6068,
+          "avg_bytes": 1517.0,
+          "max_bytes": 2820
+        },
+        {
+          "msgId": "0x02a2ca22",
+          "count": 2,
+          "total_bytes": 2362,
+          "avg_bytes": 1181.0,
+          "max_bytes": 1181
+        },
+        {
+          "msgId": "0x0c66af4f",
+          "count": 1,
+          "total_bytes": 2,
+          "avg_bytes": 2.0,
+          "max_bytes": 2
+        },
+        {
+          "msgId": "0x096a7293",
+          "count": 1,
+          "total_bytes": 23,
+          "avg_bytes": 23.0,
+          "max_bytes": 23
+        },
+        {
+          "msgId": "0x03596f29",
+          "count": 1,
+          "total_bytes": 7,
+          "avg_bytes": 7.0,
+          "max_bytes": 7
+        },
+        {
+          "msgId": "0x019f2382",
+          "count": 1,
+          "total_bytes": 2399,
+          "avg_bytes": 2399.0,
+          "max_bytes": 2399
+        },
+        {
+          "msgId": "0x087837a2",
+          "count": 1,
+          "total_bytes": 1,
+          "avg_bytes": 1.0,
+          "max_bytes": 1
+        },
+        {
+          "msgId": "0x096a13a9",
+          "count": 1,
+          "total_bytes": 12,
+          "avg_bytes": 12.0,
+          "max_bytes": 12
+        },
+        {
+          "msgId": "0x004dba16",
+          "count": 1,
+          "total_bytes": 36,
+          "avg_bytes": 36.0,
+          "max_bytes": 36
+        },
+        {
+          "msgId": "0x08cb1808",
+          "count": 1,
+          "total_bytes": 448191,
+          "avg_bytes": 448191.0,
+          "max_bytes": 448191
+        },
+        {
+          "msgId": "0x0d1ca89f",
+          "count": 1,
+          "total_bytes": 31,
+          "avg_bytes": 31.0,
+          "max_bytes": 31
+        }
+      ]
+    },
+    {
+      "file": "adventure_aux.raw",
+      "bytes": 961331,
+      "frames": 1175,
+      "complete": true,
+      "plain_bytes": 980520,
+      "msg_count": 1777,
+      "zlib_errors": 0,
+      "top": [
+        {
+          "msgId": "0x0f1c50fa",
+          "count": 701,
+          "total_bytes": 26371,
+          "avg_bytes": 37.6,
+          "max_bytes": 195
+        },
+        {
+          "msgId": "0x0d5e6671",
+          "count": 518,
+          "total_bytes": 5171,
+          "avg_bytes": 10.0,
+          "max_bytes": 10
+        },
+        {
+          "msgId": "0x04fc4d4c",
+          "count": 320,
+          "total_bytes": 4944,
+          "avg_bytes": 15.4,
+          "max_bytes": 19
+        },
+        {
+          "msgId": "0x0744d098",
+          "count": 232,
+          "total_bytes": 929164,
+          "avg_bytes": 4005.0,
+          "max_bytes": 18444
+        },
+        {
+          "msgId": "0x00292a4a",
+          "count": 4,
+          "total_bytes": 16,
+          "avg_bytes": 4.0,
+          "max_bytes": 5
+        },
+        {
+          "msgId": "0x054ac0c3",
+          "count": 1,
+          "total_bytes": 2,
+          "avg_bytes": 2.0,
+          "max_bytes": 2
+        },
+        {
+          "msgId": "0x0688c5f2",
+          "count": 1,
+          "total_bytes": 636,
+          "avg_bytes": 636.0,
+          "max_bytes": 636
+        }
+      ]
+    },
+    {
+      "file": "adventure_live_aux.raw",
+      "bytes": 3050070,
+      "frames": 878,
+      "complete": true,
+      "plain_bytes": 3076153,
+      "msg_count": 2009,
+      "zlib_errors": 0,
+      "top": [
+        {
+          "msgId": "0x0744d098",
+          "count": 660,
+          "total_bytes": 3007554,
+          "avg_bytes": 4556.9,
+          "max_bytes": 18219
+        },
+        {
+          "msgId": "0x0f1c50fa",
+          "count": 610,
+          "total_bytes": 42419,
+          "avg_bytes": 69.5,
+          "max_bytes": 592
+        },
+        {
+          "msgId": "0x04fc4d4c",
+          "count": 428,
+          "total_bytes": 6278,
+          "avg_bytes": 14.7,
+          "max_bytes": 19
+        },
+        {
+          "msgId": "0x0d5e6671",
+          "count": 301,
+          "total_bytes": 3001,
+          "avg_bytes": 10.0,
+          "max_bytes": 10
+        },
+        {
+          "msgId": "0x00292a4a",
+          "count": 8,
+          "total_bytes": 56,
+          "avg_bytes": 7.0,
+          "max_bytes": 7
+        },
+        {
+          "msgId": "0x054ac0c3",
+          "count": 1,
+          "total_bytes": 2,
+          "avg_bytes": 2.0,
+          "max_bytes": 2
+        },
+        {
+          "msgId": "0x0688c5f2",
+          "count": 1,
+          "total_bytes": 771,
+          "avg_bytes": 771.0,
+          "max_bytes": 771
+        }
+      ]
+    },
+    {
+      "file": "adventure_live_primary.raw",
+      "bytes": 590400,
+      "frames": 3440,
+      "complete": true,
+      "plain_bytes": 1658699,
+      "msg_count": 6655,
+      "zlib_errors": 1218,
+      "top": [
+        {
+          "msgId": "0x06a9613b",
+          "count": 4273,
+          "total_bytes": 155735,
+          "avg_bytes": 36.4,
+          "max_bytes": 101
+        },
+        {
+          "msgId": "0x0c814638",
+          "count": 1807,
+          "total_bytes": 90124,
+          "avg_bytes": 49.9,
+          "max_bytes": 3576
+        },
+        {
+          "msgId": "0x0c31a170",
+          "count": 250,
+          "total_bytes": 322502,
+          "avg_bytes": 1290.0,
+          "max_bytes": 7365
+        },
+        {
+          "msgId": "0x0460dfbc",
+          "count": 238,
+          "total_bytes": 3099,
+          "avg_bytes": 13.0,
+          "max_bytes": 14
+        },
+        {
+          "msgId": "0x087837a2",
+          "count": 34,
+          "total_bytes": 2217,
+          "avg_bytes": 65.2,
+          "max_bytes": 459
+        },
+        {
+          "msgId": "0x08a6c239",
+          "count": 26,
+          "total_bytes": 511116,
+          "avg_bytes": 19658.3,
+          "max_bytes": 155819
+        },
+        {
+          "msgId": "0x0c0f1766",
+          "count": 16,
+          "total_bytes": 2511,
+          "avg_bytes": 156.9,
+          "max_bytes": 305
+        },
+        {
+          "msgId": "0x0e3e4612",
+          "count": 2,
+          "total_bytes": 33957,
+          "avg_bytes": 16978.5,
+          "max_bytes": 18703
+        },
+        {
+          "msgId": "0x0c66af4f",
+          "count": 1,
+          "total_bytes": 2,
+          "avg_bytes": 2.0,
+          "max_bytes": 2
+        },
+        {
+          "msgId": "0x096a7293",
+          "count": 1,
+          "total_bytes": 23,
+          "avg_bytes": 23.0,
+          "max_bytes": 23
+        },
+        {
+          "msgId": "0x02a2ca22",
+          "count": 1,
+          "total_bytes": 1180,
+          "avg_bytes": 1180.0,
+          "max_bytes": 1180
+        },
+        {
+          "msgId": "0x03596f29",
+          "count": 1,
+          "total_bytes": 6,
+          "avg_bytes": 6.0,
+          "max_bytes": 6
+        },
+        {
+          "msgId": "0x019f2382",
+          "count": 1,
+          "total_bytes": 31631,
+          "avg_bytes": 31631.0,
+          "max_bytes": 31631
+        },
+        {
+          "msgId": "0x096a13a9",
+          "count": 1,
+          "total_bytes": 12,
+          "avg_bytes": 12.0,
+          "max_bytes": 12
+        },
+        {
+          "msgId": "0x004dba16",
+          "count": 1,
+          "total_bytes": 36,
+          "avg_bytes": 36.0,
+          "max_bytes": 36
+        },
+        {
+          "msgId": "0x08cb1808",
+          "count": 1,
+          "total_bytes": 451303,
+          "avg_bytes": 451303.0,
+          "max_bytes": 451303
+        },
+        {
+          "msgId": "0x0aa401b5",
+          "count": 1,
+          "total_bytes": 5,
+          "avg_bytes": 5.0,
+          "max_bytes": 5
+        }
+      ]
+    },
+    {
+      "file": "adventure_primary.raw",
+      "bytes": 2174790,
+      "frames": 6814,
+      "complete": true,
+      "plain_bytes": 5718355,
+      "msg_count": 78761,
+      "zlib_errors": 0,
+      "top": [
+        {
+          "msgId": "0x06a9613b",
+          "count": 47085,
+          "total_bytes": 1717186,
+          "avg_bytes": 36.5,
+          "max_bytes": 211
+        },
+        {
+          "msgId": "0x0c814638",
+          "count": 30325,
+          "total_bytes": 1052348,
+          "avg_bytes": 34.7,
+          "max_bytes": 34627
+        },
+        {
+          "msgId": "0x0c31a170",
+          "count": 777,
+          "total_bytes": 1104527,
+          "avg_bytes": 1421.5,
+          "max_bytes": 102773
+        },
+        {
+          "msgId": "0x0460dfbc",
+          "count": 492,
+          "total_bytes": 4696,
+          "avg_bytes": 9.5,
+          "max_bytes": 13
+        },
+        {
+          "msgId": "0x08a6c239",
+          "count": 28,
+          "total_bytes": 506125,
+          "avg_bytes": 18075.9,
+          "max_bytes": 155594
+        },
+        {
+          "msgId": "0x0e3e4612",
+          "count": 21,
+          "total_bytes": 420941,
+          "avg_bytes": 20044.8,
+          "max_bytes": 35525
+        },
+        {
+          "msgId": "0x0c0f1766",
+          "count": 16,
+          "total_bytes": 2511,
+          "avg_bytes": 156.9,
+          "max_bytes": 305
+        },
+        {
+          "msgId": "0x0aa401b5",
+          "count": 6,
+          "total_bytes": 30,
+          "avg_bytes": 5.0,
+          "max_bytes": 5
+        },
+        {
+          "msgId": "0x02a2ca22",
+          "count": 3,
+          "total_bytes": 3540,
+          "avg_bytes": 1180.0,
+          "max_bytes": 1180
+        },
+        {
+          "msgId": "0x0c66af4f",
+          "count": 1,
+          "total_bytes": 2,
+          "avg_bytes": 2.0,
+          "max_bytes": 2
+        },
+        {
+          "msgId": "0x096a7293",
+          "count": 1,
+          "total_bytes": 23,
+          "avg_bytes": 23.0,
+          "max_bytes": 23
+        },
+        {
+          "msgId": "0x03596f29",
+          "count": 1,
+          "total_bytes": 7,
+          "avg_bytes": 7.0,
+          "max_bytes": 7
+        },
+        {
+          "msgId": "0x019f2382",
+          "count": 1,
+          "total_bytes": 2399,
+          "avg_bytes": 2399.0,
+          "max_bytes": 2399
+        },
+        {
+          "msgId": "0x087837a2",
+          "count": 1,
+          "total_bytes": 1,
+          "avg_bytes": 1.0,
+          "max_bytes": 1
+        },
+        {
+          "msgId": "0x096a13a9",
+          "count": 1,
+          "total_bytes": 6,
+          "avg_bytes": 6.0,
+          "max_bytes": 6
+        },
+        {
+          "msgId": "0x004dba16",
+          "count": 1,
+          "total_bytes": 35,
+          "avg_bytes": 35.0,
+          "max_bytes": 35
+        },
+        {
+          "msgId": "0x08cb1808",
+          "count": 1,
+          "total_bytes": 273890,
+          "avg_bytes": 273890.0,
+          "max_bytes": 273890
+        }
+      ]
+    },
+    {
+      "file": "aux_first_100.raw",
+      "bytes": 617732,
+      "frames": 100,
+      "complete": true,
+      "plain_bytes": 617848,
+      "msg_count": 274,
+      "zlib_errors": 0,
+      "top": [
+        {
+          "msgId": "0x0744d098",
+          "count": 195,
+          "total_bytes": 613780,
+          "avg_bytes": 3147.6,
+          "max_bytes": 6094
+        },
+        {
+          "msgId": "0x0d5e6671",
+          "count": 38,
+          "total_bytes": 353,
+          "avg_bytes": 9.3,
+          "max_bytes": 10
+        },
+        {
+          "msgId": "0x04fc4d4c",
+          "count": 34,
+          "total_bytes": 612,
+          "avg_bytes": 18.0,
+          "max_bytes": 18
+        },
+        {
+          "msgId": "0x0f1c50fa",
+          "count": 5,
+          "total_bytes": 175,
+          "avg_bytes": 35.0,
+          "max_bytes": 35
+        },
+        {
+          "msgId": "0x054ac0c3",
+          "count": 1,
+          "total_bytes": 2,
+          "avg_bytes": 2.0,
+          "max_bytes": 2
+        },
+        {
+          "msgId": "0x0688c5f2",
+          "count": 1,
+          "total_bytes": 734,
+          "avg_bytes": 734.0,
+          "max_bytes": 734
+        }
+      ]
+    },
+    {
+      "file": "aux_full.raw",
+      "bytes": 4153280,
+      "frames": 864,
+      "complete": true,
+      "plain_bytes": 4172594,
+      "msg_count": 2375,
+      "zlib_errors": 0,
+      "top": [
+        {
+          "msgId": "0x0744d098",
+          "count": 1161,
+          "total_bytes": 4117639,
+          "avg_bytes": 3546.6,
+          "max_bytes": 16818
+        },
+        {
+          "msgId": "0x04fc4d4c",
+          "count": 676,
+          "total_bytes": 10543,
+          "avg_bytes": 15.6,
+          "max_bytes": 19
+        },
+        {
+          "msgId": "0x0d5e6671",
+          "count": 411,
+          "total_bytes": 4083,
+          "avg_bytes": 9.9,
+          "max_bytes": 10
+        },
+        {
+          "msgId": "0x0f1c50fa",
+          "count": 116,
+          "total_bytes": 20540,
+          "avg_bytes": 177.1,
+          "max_bytes": 3705
+        },
+        {
+          "msgId": "0x00292a4a",
+          "count": 9,
+          "total_bytes": 53,
+          "avg_bytes": 5.9,
+          "max_bytes": 7
+        },
+        {
+          "msgId": "0x054ac0c3",
+          "count": 1,
+          "total_bytes": 2,
+          "avg_bytes": 2.0,
+          "max_bytes": 2
+        },
+        {
+          "msgId": "0x0688c5f2",
+          "count": 1,
+          "total_bytes": 734,
+          "avg_bytes": 734.0,
+          "max_bytes": 734
+        }
+      ]
+    },
+    {
+      "file": "club_aux.raw",
+      "bytes": 740833,
+      "frames": 237,
+      "complete": true,
+      "plain_bytes": 313998,
+      "msg_count": 71,
+      "zlib_errors": 231,
+      "top": [
+        {
+          "msgId": "0x0744d098",
+          "count": 69,
+          "total_bytes": 313324,
+          "avg_bytes": 4540.9,
+          "max_bytes": 9382
+        },
+        {
+          "msgId": "0x054ac0c3",
+          "count": 1,
+          "total_bytes": 2,
+          "avg_bytes": 2.0,
+          "max_bytes": 2
+        },
+        {
+          "msgId": "0x0f1c50fa",
+          "count": 1,
+          "total_bytes": 104,
+          "avg_bytes": 104.0,
+          "max_bytes": 104
+        }
+      ]
+    },
+    {
+      "file": "club_primary.raw",
+      "bytes": 261883,
+      "frames": 767,
+      "complete": true,
+      "plain_bytes": 984840,
+      "msg_count": 1977,
+      "zlib_errors": 0,
+      "top": [
+        {
+          "msgId": "0x06a9613b",
+          "count": 1395,
+          "total_bytes": 49188,
+          "avg_bytes": 35.3,
+          "max_bytes": 64
+        },
+        {
+          "msgId": "0x0c814638",
+          "count": 430,
+          "total_bytes": 31193,
+          "avg_bytes": 72.5,
+          "max_bytes": 2226
+        },
+        {
+          "msgId": "0x0460dfbc",
+          "count": 63,
+          "total_bytes": 819,
+          "avg_bytes": 13.0,
+          "max_bytes": 13
+        },
+        {
+          "msgId": "0x0c31a170",
+          "count": 33,
+          "total_bytes": 41617,
+          "avg_bytes": 1261.1,
+          "max_bytes": 9024
+        },
+        {
+          "msgId": "0x08a6c239",
+          "count": 26,
+          "total_bytes": 509451,
+          "avg_bytes": 19594.3,
+          "max_bytes": 155594
+        },
+        {
+          "msgId": "0x0c0f1766",
+          "count": 16,
+          "total_bytes": 2511,
+          "avg_bytes": 156.9,
+          "max_bytes": 305
+        },
+        {
+          "msgId": "0x087837a2",
+          "count": 3,
+          "total_bytes": 211,
+          "avg_bytes": 70.3,
+          "max_bytes": 104
+        },
+        {
+          "msgId": "0x0e3e4612",
+          "count": 2,
+          "total_bytes": 41518,
+          "avg_bytes": 20759.0,
+          "max_bytes": 23954
+        },
+        {
+          "msgId": "0x0c66af4f",
+          "count": 1,
+          "total_bytes": 2,
+          "avg_bytes": 2.0,
+          "max_bytes": 2
+        },
+        {
+          "msgId": "0x096a7293",
+          "count": 1,
+          "total_bytes": 23,
+          "avg_bytes": 23.0,
+          "max_bytes": 23
+        },
+        {
+          "msgId": "0x02a2ca22",
+          "count": 1,
+          "total_bytes": 1180,
+          "avg_bytes": 1180.0,
+          "max_bytes": 1180
+        },
+        {
+          "msgId": "0x03596f29",
+          "count": 1,
+          "total_bytes": 7,
+          "avg_bytes": 7.0,
+          "max_bytes": 7
+        },
+        {
+          "msgId": "0x019f2382",
+          "count": 1,
+          "total_bytes": 17802,
+          "avg_bytes": 17802.0,
+          "max_bytes": 17802
+        },
+        {
+          "msgId": "0x096a13a9",
+          "count": 1,
+          "total_bytes": 6,
+          "avg_bytes": 6.0,
+          "max_bytes": 6
+        },
+        {
+          "msgId": "0x004dba16",
+          "count": 1,
+          "total_bytes": 35,
+          "avg_bytes": 35.0,
+          "max_bytes": 35
+        },
+        {
+          "msgId": "0x08cb1808",
+          "count": 1,
+          "total_bytes": 273449,
+          "avg_bytes": 273449.0,
+          "max_bytes": 273449
+        },
+        {
+          "msgId": "0x0d1ca89f",
+          "count": 1,
+          "total_bytes": 12,
+          "avg_bytes": 12.0,
+          "max_bytes": 12
+        }
+      ]
+    },
+    {
+      "file": "hub_aux.raw",
+      "bytes": 4564112,
+      "frames": 864,
+      "complete": true,
+      "plain_bytes": 4583426,
+      "msg_count": 2456,
+      "zlib_errors": 0,
+      "top": [
+        {
+          "msgId": "0x0744d098",
+          "count": 1242,
+          "total_bytes": 4527823,
+          "avg_bytes": 3645.6,
+          "max_bytes": 16818
+        },
+        {
+          "msgId": "0x04fc4d4c",
+          "count": 676,
+          "total_bytes": 10543,
+          "avg_bytes": 15.6,
+          "max_bytes": 19
+        },
+        {
+          "msgId": "0x0d5e6671",
+          "count": 411,
+          "total_bytes": 4083,
+          "avg_bytes": 9.9,
+          "max_bytes": 10
+        },
+        {
+          "msgId": "0x0f1c50fa",
+          "count": 116,
+          "total_bytes": 20540,
+          "avg_bytes": 177.1,
+          "max_bytes": 3705
+        },
+        {
+          "msgId": "0x00292a4a",
+          "count": 9,
+          "total_bytes": 53,
+          "avg_bytes": 5.9,
+          "max_bytes": 7
+        },
+        {
+          "msgId": "0x054ac0c3",
+          "count": 1,
+          "total_bytes": 2,
+          "avg_bytes": 2.0,
+          "max_bytes": 2
+        },
+        {
+          "msgId": "0x0688c5f2",
+          "count": 1,
+          "total_bytes": 734,
+          "avg_bytes": 734.0,
+          "max_bytes": 734
+        }
+      ]
+    },
+    {
+      "file": "hub_live_aux.raw",
+      "bytes": 4772611,
+      "frames": 551,
+      "complete": true,
+      "plain_bytes": 4805146,
+      "msg_count": 2829,
+      "zlib_errors": 0,
+      "top": [
+        {
+          "msgId": "0x04fc4d4c",
+          "count": 1446,
+          "total_bytes": 20682,
+          "avg_bytes": 14.3,
+          "max_bytes": 20
+        },
+        {
+          "msgId": "0x0744d098",
+          "count": 1049,
+          "total_bytes": 4739084,
+          "avg_bytes": 4517.7,
+          "max_bytes": 15675
+        },
+        {
+          "msgId": "0x0d5e6671",
+          "count": 259,
+          "total_bytes": 2581,
+          "avg_bytes": 10.0,
+          "max_bytes": 10
+        },
+        {
+          "msgId": "0x0f1c50fa",
+          "count": 63,
+          "total_bytes": 19401,
+          "avg_bytes": 308.0,
+          "max_bytes": 3146
+        },
+        {
+          "msgId": "0x00292a4a",
+          "count": 10,
+          "total_bytes": 58,
+          "avg_bytes": 5.8,
+          "max_bytes": 7
+        },
+        {
+          "msgId": "0x054ac0c3",
+          "count": 1,
+          "total_bytes": 2,
+          "avg_bytes": 2.0,
+          "max_bytes": 2
+        },
+        {
+          "msgId": "0x0688c5f2",
+          "count": 1,
+          "total_bytes": 706,
+          "avg_bytes": 706.0,
+          "max_bytes": 706
+        }
+      ]
+    },
+    {
+      "file": "hub_live_primary.raw",
+      "bytes": 604511,
+      "frames": 3139,
+      "complete": true,
+      "plain_bytes": 1818669,
+      "msg_count": 10123,
+      "zlib_errors": 238,
+      "top": [
+        {
+          "msgId": "0x06a9613b",
+          "count": 6444,
+          "total_bytes": 237186,
+          "avg_bytes": 36.8,
+          "max_bytes": 236
+        },
+        {
+          "msgId": "0x0c814638",
+          "count": 2701,
+          "total_bytes": 162461,
+          "avg_bytes": 60.1,
+          "max_bytes": 3495
+        },
+        {
+          "msgId": "0x0460dfbc",
+          "count": 509,
+          "total_bytes": 6254,
+          "avg_bytes": 12.3,
+          "max_bytes": 14
+        },
+        {
+          "msgId": "0x0c31a170",
+          "count": 370,
+          "total_bytes": 273030,
+          "avg_bytes": 737.9,
+          "max_bytes": 9023
+        },
+        {
+          "msgId": "0x087837a2",
+          "count": 40,
+          "total_bytes": 2462,
+          "avg_bytes": 61.5,
+          "max_bytes": 349
+        },
+        {
+          "msgId": "0x08a6c239",
+          "count": 26,
+          "total_bytes": 508184,
+          "avg_bytes": 19545.5,
+          "max_bytes": 155819
+        },
+        {
+          "msgId": "0x0c0f1766",
+          "count": 16,
+          "total_bytes": 2511,
+          "avg_bytes": 156.9,
+          "max_bytes": 305
+        },
+        {
+          "msgId": "0x0e3e4612",
+          "count": 5,
+          "total_bytes": 76976,
+          "avg_bytes": 15395.2,
+          "max_bytes": 20336
+        },
+        {
+          "msgId": "0x02a2ca22",
+          "count": 2,
+          "total_bytes": 2360,
+          "avg_bytes": 1180.0,
+          "max_bytes": 1180
+        },
+        {
+          "msgId": "0x0aa401b5",
+          "count": 2,
+          "total_bytes": 10,
+          "avg_bytes": 5.0,
+          "max_bytes": 5
+        },
+        {
+          "msgId": "0x0c66af4f",
+          "count": 1,
+          "total_bytes": 2,
+          "avg_bytes": 2.0,
+          "max_bytes": 2
+        },
+        {
+          "msgId": "0x096a7293",
+          "count": 1,
+          "total_bytes": 23,
+          "avg_bytes": 23.0,
+          "max_bytes": 23
+        },
+        {
+          "msgId": "0x03596f29",
+          "count": 1,
+          "total_bytes": 7,
+          "avg_bytes": 7.0,
+          "max_bytes": 7
+        },
+        {
+          "msgId": "0x019f2382",
+          "count": 1,
+          "total_bytes": 17801,
+          "avg_bytes": 17801.0,
+          "max_bytes": 17801
+        },
+        {
+          "msgId": "0x096a13a9",
+          "count": 1,
+          "total_bytes": 12,
+          "avg_bytes": 12.0,
+          "max_bytes": 12
+        },
+        {
+          "msgId": "0x004dba16",
+          "count": 1,
+          "total_bytes": 35,
+          "avg_bytes": 35.0,
+          "max_bytes": 35
+        },
+        {
+          "msgId": "0x08cb1808",
+          "count": 1,
+          "total_bytes": 448342,
+          "avg_bytes": 448342.0,
+          "max_bytes": 448342
+        },
+        {
+          "msgId": "0x08380fe1",
+          "count": 1,
+          "total_bytes": 29,
+          "avg_bytes": 29.0,
+          "max_bytes": 29
+        }
+      ]
+    },
+    {
+      "file": "hub_primary.raw",
+      "bytes": 713583,
+      "frames": 4803,
+      "complete": true,
+      "plain_bytes": 2527817,
+      "msg_count": 17941,
+      "zlib_errors": 0,
+      "top": [
+        {
+          "msgId": "0x06a9613b",
+          "count": 10982,
+          "total_bytes": 418514,
+          "avg_bytes": 38.1,
+          "max_bytes": 18193
+        },
+        {
+          "msgId": "0x0c814638",
+          "count": 5391,
+          "total_bytes": 206719,
+          "avg_bytes": 38.3,
+          "max_bytes": 2742
+        },
+        {
+          "msgId": "0x0460dfbc",
+          "count": 780,
+          "total_bytes": 8748,
+          "avg_bytes": 11.2,
+          "max_bytes": 13
+        },
+        {
+          "msgId": "0x0c31a170",
+          "count": 729,
+          "total_bytes": 952227,
+          "avg_bytes": 1306.2,
+          "max_bytes": 7361
+        },
+        {
+          "msgId": "0x08a6c239",
+          "count": 26,
+          "total_bytes": 511825,
+          "avg_bytes": 19685.6,
+          "max_bytes": 159643
+        },
+        {
+          "msgId": "0x0c0f1766",
+          "count": 16,
+          "total_bytes": 2511,
+          "avg_bytes": 156.9,
+          "max_bytes": 305
+        },
+        {
+          "msgId": "0x087837a2",
+          "count": 6,
+          "total_bytes": 520,
+          "avg_bytes": 86.7,
+          "max_bytes": 199
+        },
+        {
+          "msgId": "0x02a2ca22",
+          "count": 2,
+          "total_bytes": 2360,
+          "avg_bytes": 1180.0,
+          "max_bytes": 1180
+        },
+        {
+          "msgId": "0x0c66af4f",
+          "count": 1,
+          "total_bytes": 2,
+          "avg_bytes": 2.0,
+          "max_bytes": 2
+        },
+        {
+          "msgId": "0x096a7293",
+          "count": 1,
+          "total_bytes": 23,
+          "avg_bytes": 23.0,
+          "max_bytes": 23
+        },
+        {
+          "msgId": "0x03596f29",
+          "count": 1,
+          "total_bytes": 7,
+          "avg_bytes": 7.0,
+          "max_bytes": 7
+        },
+        {
+          "msgId": "0x019f2382",
+          "count": 1,
+          "total_bytes": 4635,
+          "avg_bytes": 4635.0,
+          "max_bytes": 4635
+        },
+        {
+          "msgId": "0x096a13a9",
+          "count": 1,
+          "total_bytes": 6,
+          "avg_bytes": 6.0,
+          "max_bytes": 6
+        },
+        {
+          "msgId": "0x004dba16",
+          "count": 1,
+          "total_bytes": 36,
+          "avg_bytes": 36.0,
+          "max_bytes": 36
+        },
+        {
+          "msgId": "0x08cb1808",
+          "count": 1,
+          "total_bytes": 268635,
+          "avg_bytes": 268635.0,
+          "max_bytes": 268635
+        },
+        {
+          "msgId": "0x0e3e4612",
+          "count": 1,
+          "total_bytes": 7492,
+          "avg_bytes": 7492.0,
+          "max_bytes": 7492
+        },
+        {
+          "msgId": "0x08380fe1",
+          "count": 1,
+          "total_bytes": 29,
+          "avg_bytes": 29.0,
+          "max_bytes": 29
+        }
+      ]
+    },
+    {
+      "file": "primary_full.raw",
+      "bytes": 713583,
+      "frames": 4803,
+      "complete": true,
+      "plain_bytes": 2527817,
+      "msg_count": 17941,
+      "zlib_errors": 0,
+      "top": [
+        {
+          "msgId": "0x06a9613b",
+          "count": 10982,
+          "total_bytes": 418514,
+          "avg_bytes": 38.1,
+          "max_bytes": 18193
+        },
+        {
+          "msgId": "0x0c814638",
+          "count": 5391,
+          "total_bytes": 206719,
+          "avg_bytes": 38.3,
+          "max_bytes": 2742
+        },
+        {
+          "msgId": "0x0460dfbc",
+          "count": 780,
+          "total_bytes": 8748,
+          "avg_bytes": 11.2,
+          "max_bytes": 13
+        },
+        {
+          "msgId": "0x0c31a170",
+          "count": 729,
+          "total_bytes": 952227,
+          "avg_bytes": 1306.2,
+          "max_bytes": 7361
+        },
+        {
+          "msgId": "0x08a6c239",
+          "count": 26,
+          "total_bytes": 511825,
+          "avg_bytes": 19685.6,
+          "max_bytes": 159643
+        },
+        {
+          "msgId": "0x0c0f1766",
+          "count": 16,
+          "total_bytes": 2511,
+          "avg_bytes": 156.9,
+          "max_bytes": 305
+        },
+        {
+          "msgId": "0x087837a2",
+          "count": 6,
+          "total_bytes": 520,
+          "avg_bytes": 86.7,
+          "max_bytes": 199
+        },
+        {
+          "msgId": "0x02a2ca22",
+          "count": 2,
+          "total_bytes": 2360,
+          "avg_bytes": 1180.0,
+          "max_bytes": 1180
+        },
+        {
+          "msgId": "0x0c66af4f",
+          "count": 1,
+          "total_bytes": 2,
+          "avg_bytes": 2.0,
+          "max_bytes": 2
+        },
+        {
+          "msgId": "0x096a7293",
+          "count": 1,
+          "total_bytes": 23,
+          "avg_bytes": 23.0,
+          "max_bytes": 23
+        },
+        {
+          "msgId": "0x03596f29",
+          "count": 1,
+          "total_bytes": 7,
+          "avg_bytes": 7.0,
+          "max_bytes": 7
+        },
+        {
+          "msgId": "0x019f2382",
+          "count": 1,
+          "total_bytes": 4635,
+          "avg_bytes": 4635.0,
+          "max_bytes": 4635
+        },
+        {
+          "msgId": "0x096a13a9",
+          "count": 1,
+          "total_bytes": 6,
+          "avg_bytes": 6.0,
+          "max_bytes": 6
+        },
+        {
+          "msgId": "0x004dba16",
+          "count": 1,
+          "total_bytes": 36,
+          "avg_bytes": 36.0,
+          "max_bytes": 36
+        },
+        {
+          "msgId": "0x08cb1808",
+          "count": 1,
+          "total_bytes": 268635,
+          "avg_bytes": 268635.0,
+          "max_bytes": 268635
+        },
+        {
+          "msgId": "0x0e3e4612",
+          "count": 1,
+          "total_bytes": 7492,
+          "avg_bytes": 7492.0,
+          "max_bytes": 7492
+        },
+        {
+          "msgId": "0x08380fe1",
+          "count": 1,
+          "total_bytes": 29,
+          "avg_bytes": 29.0,
+          "max_bytes": 29
+        }
+      ]
+    },
+    {
+      "file": "primary_init_60.raw",
+      "bytes": 167980,
+      "frames": 60,
+      "complete": true,
+      "plain_bytes": 825208,
+      "msg_count": 197,
+      "zlib_errors": 0,
+      "top": [
+        {
+          "msgId": "0x06a9613b",
+          "count": 92,
+          "total_bytes": 3402,
+          "avg_bytes": 37.0,
+          "max_bytes": 44
+        },
+        {
+          "msgId": "0x0c814638",
+          "count": 27,
+          "total_bytes": 3436,
+          "avg_bytes": 127.3,
+          "max_bytes": 2153
+        },
+        {
+          "msgId": "0x0c31a170",
+          "count": 27,
+          "total_bytes": 27735,
+          "avg_bytes": 1027.2,
+          "max_bytes": 2561
+        },
+        {
+          "msgId": "0x08a6c239",
+          "count": 26,
+          "total_bytes": 511825,
+          "avg_bytes": 19685.6,
+          "max_bytes": 159643
+        },
+        {
+          "msgId": "0x0c0f1766",
+          "count": 16,
+          "total_bytes": 2511,
+          "avg_bytes": 156.9,
+          "max_bytes": 305
+        },
+        {
+          "msgId": "0x0c66af4f",
+          "count": 1,
+          "total_bytes": 2,
+          "avg_bytes": 2.0,
+          "max_bytes": 2
+        },
+        {
+          "msgId": "0x096a7293",
+          "count": 1,
+          "total_bytes": 23,
+          "avg_bytes": 23.0,
+          "max_bytes": 23
+        },
+        {
+          "msgId": "0x02a2ca22",
+          "count": 1,
+          "total_bytes": 1180,
+          "avg_bytes": 1180.0,
+          "max_bytes": 1180
+        },
+        {
+          "msgId": "0x03596f29",
+          "count": 1,
+          "total_bytes": 7,
+          "avg_bytes": 7.0,
+          "max_bytes": 7
+        },
+        {
+          "msgId": "0x019f2382",
+          "count": 1,
+          "total_bytes": 4635,
+          "avg_bytes": 4635.0,
+          "max_bytes": 4635
+        },
+        {
+          "msgId": "0x087837a2",
+          "count": 1,
+          "total_bytes": 199,
+          "avg_bytes": 199.0,
+          "max_bytes": 199
+        },
+        {
+          "msgId": "0x096a13a9",
+          "count": 1,
+          "total_bytes": 6,
+          "avg_bytes": 6.0,
+          "max_bytes": 6
+        },
+        {
+          "msgId": "0x004dba16",
+          "count": 1,
+          "total_bytes": 36,
+          "avg_bytes": 36.0,
+          "max_bytes": 36
+        },
+        {
+          "msgId": "0x08cb1808",
+          "count": 1,
+          "total_bytes": 268635,
+          "avg_bytes": 268635.0,
+          "max_bytes": 268635
+        }
+      ]
+    },
+    {
+      "file": "shadow_aux.raw",
+      "bytes": 743196,
+      "frames": 28,
+      "complete": true,
+      "plain_bytes": 743369,
+      "msg_count": 173,
+      "zlib_errors": 0,
+      "top": [
+        {
+          "msgId": "0x0744d098",
+          "count": 154,
+          "total_bytes": 741125,
+          "avg_bytes": 4812.5,
+          "max_bytes": 12721
+        },
+        {
+          "msgId": "0x0d5e6671",
+          "count": 17,
+          "total_bytes": 152,
+          "avg_bytes": 8.9,
+          "max_bytes": 10
+        },
+        {
+          "msgId": "0x054ac0c3",
+          "count": 1,
+          "total_bytes": 2,
+          "avg_bytes": 2.0,
+          "max_bytes": 2
+        },
+        {
+          "msgId": "0x0688c5f2",
+          "count": 1,
+          "total_bytes": 706,
+          "avg_bytes": 706.0,
+          "max_bytes": 706
+        }
+      ]
+    },
+    {
+      "file": "shadow_primary.raw",
+      "bytes": 190140,
+      "frames": 252,
+      "complete": true,
+      "plain_bytes": 910889,
+      "msg_count": 664,
+      "zlib_errors": 0,
+      "top": [
+        {
+          "msgId": "0x06a9613b",
+          "count": 276,
+          "total_bytes": 10493,
+          "avg_bytes": 38.0,
+          "max_bytes": 65
+        },
+        {
+          "msgId": "0x0c814638",
+          "count": 228,
+          "total_bytes": 12892,
+          "avg_bytes": 56.5,
+          "max_bytes": 1894
+        },
+        {
+          "msgId": "0x0460dfbc",
+          "count": 68,
+          "total_bytes": 727,
+          "avg_bytes": 10.7,
+          "max_bytes": 13
+        },
+        {
+          "msgId": "0x0c31a170",
+          "count": 38,
+          "total_bytes": 66147,
+          "avg_bytes": 1740.7,
+          "max_bytes": 7246
+        },
+        {
+          "msgId": "0x08a6c239",
+          "count": 26,
+          "total_bytes": 505865,
+          "avg_bytes": 19456.3,
+          "max_bytes": 155594
+        },
+        {
+          "msgId": "0x0c0f1766",
+          "count": 16,
+          "total_bytes": 2511,
+          "avg_bytes": 156.9,
+          "max_bytes": 305
+        },
+        {
+          "msgId": "0x087837a2",
+          "count": 2,
+          "total_bytes": 159,
+          "avg_bytes": 79.5,
+          "max_bytes": 104
+        },
+        {
+          "msgId": "0x0c66af4f",
+          "count": 1,
+          "total_bytes": 2,
+          "avg_bytes": 2.0,
+          "max_bytes": 2
+        },
+        {
+          "msgId": "0x096a7293",
+          "count": 1,
+          "total_bytes": 23,
+          "avg_bytes": 23.0,
+          "max_bytes": 23
+        },
+        {
+          "msgId": "0x02a2ca22",
+          "count": 1,
+          "total_bytes": 1180,
+          "avg_bytes": 1180.0,
+          "max_bytes": 1180
+        },
+        {
+          "msgId": "0x03596f29",
+          "count": 1,
+          "total_bytes": 7,
+          "avg_bytes": 7.0,
+          "max_bytes": 7
+        },
+        {
+          "msgId": "0x019f2382",
+          "count": 1,
+          "total_bytes": 31630,
+          "avg_bytes": 31630.0,
+          "max_bytes": 31630
+        },
+        {
+          "msgId": "0x0aa401b5",
+          "count": 1,
+          "total_bytes": 5,
+          "avg_bytes": 5.0,
+          "max_bytes": 5
+        },
+        {
+          "msgId": "0x096a13a9",
+          "count": 1,
+          "total_bytes": 6,
+          "avg_bytes": 6.0,
+          "max_bytes": 6
+        },
+        {
+          "msgId": "0x004dba16",
+          "count": 1,
+          "total_bytes": 34,
+          "avg_bytes": 34.0,
+          "max_bytes": 34
+        },
+        {
+          "msgId": "0x08cb1808",
+          "count": 1,
+          "total_bytes": 273884,
+          "avg_bytes": 273884.0,
+          "max_bytes": 273884
+        },
+        {
+          "msgId": "0x0d1ca89f",
+          "count": 1,
+          "total_bytes": 12,
+          "avg_bytes": 12.0,
+          "max_bytes": 12
+        }
+      ]
+    }
+  ],
+  "merged": [
+    {
+      "msgId": "0x06a9613b",
+      "count": 115452,
+      "total_bytes": 4618986,
+      "avg_bytes": 40.0,
+      "max_bytes": 121622
+    },
+    {
+      "msgId": "0x0c814638",
+      "count": 84169,
+      "total_bytes": 3427843,
+      "avg_bytes": 40.7,
+      "max_bytes": 37724
+    },
+    {
+      "msgId": "0x0744d098",
+      "count": 5304,
+      "total_bytes": 20779366,
+      "avg_bytes": 3917.7,
+      "max_bytes": 35666
+    },
+    {
+      "msgId": "0x0c31a170",
+      "count": 4355,
+      "total_bytes": 6808618,
+      "avg_bytes": 1563.4,
+      "max_bytes": 102773
+    },
+    {
+      "msgId": "0x0460dfbc",
+      "count": 4337,
+      "total_bytes": 46953,
+      "avg_bytes": 10.8,
+      "max_bytes": 14
+    },
+    {
+      "msgId": "0x04fc4d4c",
+      "count": 3651,
+      "total_bytes": 54582,
+      "avg_bytes": 14.9,
+      "max_bytes": 20
+    },
+    {
+      "msgId": "0x0d5e6671",
+      "count": 2237,
+      "total_bytes": 22235,
+      "avg_bytes": 9.9,
+      "max_bytes": 10
+    },
+    {
+      "msgId": "0x0f1c50fa",
+      "count": 1911,
+      "total_bytes": 139628,
+      "avg_bytes": 73.1,
+      "max_bytes": 3705
+    },
+    {
+      "msgId": "0x08a6c239",
+      "count": 238,
+      "total_bytes": 4583371,
+      "avg_bytes": 19257.9,
+      "max_bytes": 159643
+    },
+    {
+      "msgId": "0x0c0f1766",
+      "count": 144,
+      "total_bytes": 22599,
+      "avg_bytes": 156.9,
+      "max_bytes": 305
+    },
+    {
+      "msgId": "0x087837a2",
+      "count": 94,
+      "total_bytes": 6290,
+      "avg_bytes": 66.9,
+      "max_bytes": 459
+    },
+    {
+      "msgId": "0x0e3e4612",
+      "count": 74,
+      "total_bytes": 1476727,
+      "avg_bytes": 19955.8,
+      "max_bytes": 35810
+    },
+    {
+      "msgId": "0x00292a4a",
+      "count": 40,
+      "total_bytes": 236,
+      "avg_bytes": 5.9,
+      "max_bytes": 7
+    },
+    {
+      "msgId": "0x0aa401b5",
+      "count": 28,
+      "total_bytes": 140,
+      "avg_bytes": 5.0,
+      "max_bytes": 5
+    },
+    {
+      "msgId": "0x02a2ca22",
+      "count": 15,
+      "total_bytes": 17702,
+      "avg_bytes": 1180.1,
+      "max_bytes": 1181
+    },
+    {
+      "msgId": "0x054ac0c3",
+      "count": 9,
+      "total_bytes": 18,
+      "avg_bytes": 2.0,
+      "max_bytes": 2
+    },
+    {
+      "msgId": "0x0c66af4f",
+      "count": 9,
+      "total_bytes": 18,
+      "avg_bytes": 2.0,
+      "max_bytes": 2
+    },
+    {
+      "msgId": "0x096a7293",
+      "count": 9,
+      "total_bytes": 207,
+      "avg_bytes": 23.0,
+      "max_bytes": 23
+    },
+    {
+      "msgId": "0x03596f29",
+      "count": 9,
+      "total_bytes": 62,
+      "avg_bytes": 6.9,
+      "max_bytes": 7
+    },
+    {
+      "msgId": "0x019f2382",
+      "count": 9,
+      "total_bytes": 117567,
+      "avg_bytes": 13063.0,
+      "max_bytes": 31631
+    },
+    {
+      "msgId": "0x096a13a9",
+      "count": 9,
+      "total_bytes": 72,
+      "avg_bytes": 8.0,
+      "max_bytes": 12
+    },
+    {
+      "msgId": "0x004dba16",
+      "count": 9,
+      "total_bytes": 319,
+      "avg_bytes": 35.4,
+      "max_bytes": 36
+    },
+    {
+      "msgId": "0x08cb1808",
+      "count": 9,
+      "total_bytes": 2974964,
+      "avg_bytes": 330551.6,
+      "max_bytes": 451303
+    },
+    {
+      "msgId": "0x0688c5f2",
+      "count": 8,
+      "total_bytes": 5672,
+      "avg_bytes": 709.0,
+      "max_bytes": 771
+    },
+    {
+      "msgId": "0x0bcdac2c",
+      "count": 4,
+      "total_bytes": 6068,
+      "avg_bytes": 1517.0,
+      "max_bytes": 2820
+    },
+    {
+      "msgId": "0x0d1ca89f",
+      "count": 3,
+      "total_bytes": 55,
+      "avg_bytes": 18.3,
+      "max_bytes": 31
+    },
+    {
+      "msgId": "0x08380fe1",
+      "count": 3,
+      "total_bytes": 87,
+      "avg_bytes": 29.0,
+      "max_bytes": 29
+    }
+  ],
+  "samples": {
+    "0x054ac0c3": {
+      "msgId": "0x054ac0c3",
+      "len": 2,
+      "hex": "010f",
+      "ascii": "..",
+      "truncated": false,
+      "file": "adventure2_live_aux.raw"
+    },
+    "0x0688c5f2": {
+      "msgId": "0x0688c5f2",
+      "len": 651,
+      "hex": "1f4017d8ebbe3f032013600f17d8ebbe3f03800113100f17d8ebbe3f03700f17d8ebbe3f031013200f17d8ebbe3f034013500f17d8ebbe3f035013500f17d8ebbe3f031013500f17d8ebbe3f033013300f17d8ebbe3f036013100f17d8ebbe3f037013100f17d8ebbe3f0380010f17d8ebbe3f031013300f17d8ebbe3f03501380010f17d8ebbe3f034013400f17d8ebbe3f032013300f17d8ebbe3f035013200f17d8ebbe3f037013400f17d8ebbe3f033013400f17d8ebbe3f03600f17d8eb",
+      "ascii": ".@....?. .`.....?..........?.p.....?... .....?.@.P.....?.P.P.....?...P.....?.0.0.....?.`.......?.p.......?........?...0.....?.P........?.@.@.....?. .0.....?.P. .....?.p.@.....?.0.@.....?.`....",
+      "truncated": true,
+      "file": "adventure2_live_aux.raw"
+    },
+    "0x0744d098": {
+      "msgId": "0x0744d098",
+      "len": 5064,
+      "hex": "03400b4016a126789cec9d0f701cd57dc7dfeedd498b245b67211419e44518d5555d239dfee01a1bef13b231269189a2b88c298d4fa7fb231d3aeb8ed3c9b29909554025e062208e4308308d0d0e654cad12c6fc99e00ac30863a74693168f6942231847614005c32436eea414faf6ddedb177bebd7f6b9010dfef97cfbe95defe7efbe7eddb7b0f8ff67afd837ecf0242884012d5cb2adc6ac5cbc2f9f46f7fb980ee99fc06add97d2d3db8b794be74c145f49ed3adf496675be8dbb6f31461",
+      "ascii": ".@.@..&x....p..}....I.$[g!...E..U]#........1&.....).O..#.:.......U@%.b .C.0...eL.........c.F...iB#.Ga@..$6........w...k..........~....{...z..~..B.@...*.j.....o.........}-=....t.E......g[.....a",
+      "truncated": true,
+      "file": "adventure2_live_aux.raw"
+    },
+    "0x0f1c50fa": {
+      "msgId": "0x0f1c50fa",
+      "len": 34,
+      "hex": "03300b501370d701dfba942a1f0103a5045f01019f01010302df0101009f02000f0f",
+      "ascii": ".0.P.p.....*....._................",
+      "truncated": false,
+      "file": "adventure2_live_aux.raw"
+    },
+    "0x0d5e6671": {
+      "msgId": "0x0d5e6671",
+      "len": 1,
+      "hex": "0f",
+      "ascii": ".",
+      "truncated": false,
+      "file": "adventure2_live_aux.raw"
+    },
+    "0x04fc4d4c": {
+      "msgId": "0x04fc4d4c",
+      "len": 10,
+      "hex": "02070b56136a1a13290f",
+      "ascii": "...V.j..).",
+      "truncated": false,
+      "file": "adventure2_live_aux.raw"
+    },
+    "0x0c66af4f": {
+      "msgId": "0x0c66af4f",
+      "len": 2,
+      "hex": "010f",
+      "ascii": "..",
+      "truncated": false,
+      "file": "adventure2_live_primary.raw"
+    },
+    "0x096a7293": {
+      "msgId": "0x096a7293",
+      "len": 23,
+      "hex": "06143e500004001402240a3412441408be010000081e0f",
+      "ascii": "..>P.....$.4.D.........",
+      "truncated": false,
+      "file": "adventure2_live_primary.raw"
+    },
+    "0x02a2ca22": {
+      "msgId": "0x02a2ca22",
+      "len": 1181,
+      "hex": "0392010e960936616632643365616d7a38363572363a7a4630535369322e335d4a7d4663623d4b3736734b703466283e6b7428543c3830727239314459422e442b6e376d333661295d623444553d42412e6f6b72426a395e36476a4e3e5b3152674246342d306d7651616c632f7737634e5a3d3759754772672b2a23556a4d78354c5b3c79783a4e3769487d3576265e3a4d6226653a2d2e2843477650574a2f346d7553424d4d296855486374343d6d237a53786c68303c282b794069535332",
+      "ascii": "......6af2d3eamz865r6:zF0SSi2.3]J}Fcb=K76sKp4f(>kt(T<80rr91DYB.D+n7m36a)]b4DU=BA.okrBj9^6GjN>[1RgBF4-0mvQalc/w7cNZ=7YuGrg+*#UjMx5L[<yx:N7iH}5v&^:Mb&e:-.(CGvPWJ/4muSBMM)hUHct4=m#zSxlh0<(+y@iSS2",
+      "truncated": true,
+      "file": "adventure2_live_primary.raw"
+    },
+    "0x03596f29": {
+      "msgId": "0x03596f29",
+      "len": 7,
+      "hex": "0acb949ce4040f",
+      "ascii": ".......",
+      "truncated": false,
+      "file": "adventure2_live_primary.raw"
+    },
+    "0x019f2382": {
+      "msgId": "0x019f2382",
+      "len": 2399,
+      "hex": "02c5e5060ed712069d26ffffffffffff102620feffffff0f30feffffff0f42d59182e00e5000780424487562ae080803487562be01580004154c6f6f745461626c655f476c6f62616c44726f707314104c6f6f745461626c655f43756269747324114c6f6f745461626c655f4e504354797065341a4c6f6f745461626c655f476c6f62616c48617276657374696e6744174c6f6f745461626c655f476c6f62616c486f6c6964617908be02ae0400040816244f626a6563746976655f5365616f",
+      "ascii": ".........&.......& .....0.....B.....P.x.$Hub....Hub..X...LootTable_GlobalDrops..LootTable_Cubits$.LootTable_NPCType4.LootTable_GlobalHarvestingD.LootTable_GlobalHoliday.........$Objective_Seao",
+      "truncated": true,
+      "file": "adventure2_live_primary.raw"
+    },
+    "0x06a9613b": {
+      "msgId": "0x06a9613b",
+      "len": 44,
+      "hex": "03a4d80a0e11120000000051fa7b3f0000000080ce34be1610536574526f746174696f6e4c6f63616c23170f",
+      "ascii": "...........Q.{?......4...SetRotationLocal#..",
+      "truncated": false,
+      "file": "adventure2_live_primary.raw"
+    },
+    "0x0c814638": {
+      "msgId": "0x0c814638",
+      "len": 18,
+      "hex": "0399dc0b0e0b240300001e580400101e1e0f",
+      "ascii": "......$....X......",
+      "truncated": false,
+      "file": "adventure2_live_primary.raw"
+    },
+    "0x087837a2": {
+      "msgId": "0x087837a2",
+      "len": 1,
+      "hex": "0f",
+      "ascii": ".",
+      "truncated": false,
+      "file": "adventure2_live_primary.raw"
+    },
+    "0x0c31a170": {
+      "msgId": "0x0c31a170",
+      "len": 3723,
+      "hex": "03b7010efe1c58ee02f91c003208216e70632f6576656e74732f323032362f7363686f6f6c5f666973685f627564647916000000e0ffffef4720041e10001e2e3b0c34000093428300ac4200008b421c3400000000000000000000000034000020c1440000803f50026c44000000000a05353f00000000dd0435bf1e167e3eae1000045e010010001e145e010010001e245e010010001e345e010010001e445e010010001e545e010010001e645e010010001e745e010010001e84015e010010",
+      "ascii": "......X.....2.!npc/events/2026/school_fish_buddy........G ......;.4...B...B...B.4............4.. .D...?P.lD......5?......5...~>....^......^.....$^.....4^.....D^.....T^.....d^.....t^.......^...",
+      "truncated": true,
+      "file": "adventure2_live_primary.raw"
+    },
+    "0x0460dfbc": {
+      "msgId": "0x0460dfbc",
+      "len": 11,
+      "hex": "039eaa080b4013501b400f",
+      "ascii": ".....@.P.@.",
+      "truncated": false,
+      "file": "adventure2_live_primary.raw"
+    },
+    "0x0c0f1766": {
+      "msgId": "0x0c0f1766",
+      "len": 133,
+      "hex": "060264650e18244d61726b6574706c6163655f5265737472696374696f6e166444696573652046756e6b74696f6e206b616e6e206e6163682064656d204b6175662065696e65732050726f64756b747320696d205765727420766f6e203520455552206f646572206d65687220696d2053686f702067656e75747a742077657264656e2e0f",
+      "ascii": "..de..$Marketplace_Restriction.dDiese Funktion kann nach dem Kauf eines Produkts im Wert von 5 EUR oder mehr im Shop genutzt werden..",
+      "truncated": false,
+      "file": "adventure2_live_primary.raw"
+    },
+    "0x096a13a9": {
+      "msgId": "0x096a13a9",
+      "len": 12,
+      "hex": "03acf5c7130b0313031b030f",
+      "ascii": "............",
+      "truncated": false,
+      "file": "adventure2_live_primary.raw"
+    },
+    "0x004dba16": {
+      "msgId": "0x004dba16",
+      "len": 36,
+      "hex": "02c5e50657e0f9b104050010f9cdc95aa3400d0000f04313051dc3ff734c4abd2f400f0f",
+      "ascii": "....W..........Z.@....C.....sLJ./@..",
+      "truncated": false,
+      "file": "adventure2_live_primary.raw"
+    },
+    "0x08a6c239": {
+      "msgId": "0x08a6c239",
+      "len": 36,
+      "hex": "03090e0d36120a0005080020041e32011e1610746f7765726c6561646572626f6172640f",
+      "ascii": "....6...... ..2....towerleaderboard.",
+      "truncated": false,
+      "file": "adventure2_live_primary.raw"
+    },
+    "0x08cb1808": {
+      "msgId": "0x08cb1808",
+      "len": 448191,
+      "hex": "03d9ea0c16b6ad1b00b2d519afad1b006e080020041e0c30feffffff0ffeffffff0ffeffffff0f100028083164756d6265723136acfa71020000000040c801b00102c00100f00190b68cb404a00202b00200c00200d002e407e602b200000000000000800300ce192e0008a00300c00300d003011e06e2f08bc4a10100001e2e3b0c3400008742db1aac42000081421c3400000000ea4e96bf00000000340000e8c1440000003f50026c440000000000000000000000000000803f1e10011e96",
+      "ascii": "................n.. ...0.................(.1dumber16..q.....@...................................................................;.4...B...B...B.4.....N......4....D...?P.lD...............?.....",
+      "truncated": true,
+      "file": "adventure2_live_primary.raw"
+    },
+    "0x0e3e4612": {
+      "msgId": "0x0e3e4612",
+      "len": 7681,
+      "hex": "0382b00b0ef93b7801e45d0b701bc779debd3b40278ab22805a261473e33326d337e8812c5b8749af02552afe8c1a1685bd34c75028923090b04500094c44ca76154d4511d27c36a18d7769d865131aeaa7850c5c5b8aae3308a07cda81e5b551dd4f1643c0ee34153c5e33aaa83b86ac763f5dbbd0370580214c4471f138ceef6fee3be6ef7df7ffffdff6f572436537bfc8794fc8e4aea14ad7ae34757af5e5d55b8d5900675d817f18483473cf77df1d34f2b04bff6f3f40c95ce5172994e",
+      "ascii": "......;x..].p..y..;@'..(..aG>32m3~....t..%R....h[.Lu..#...P...L.aT.Q.'.j..v..Q1..xP.....0.....[U...d<..AS..:...j.c....pX...G........n......oW$6S{.....J...z.GW.^]U....u.....G<.}..O+........Qr.N",
+      "truncated": true,
+      "file": "adventure2_live_primary.raw"
+    },
+    "0x0aa401b5": {
+      "msgId": "0x0aa401b5",
+      "len": 5,
+      "hex": "03b6980b0f",
+      "ascii": ".....",
+      "truncated": false,
+      "file": "adventure2_live_primary.raw"
+    },
+    "0x0bcdac2c": {
+      "msgId": "0x0bcdac2c",
+      "len": 2819,
+      "hex": "03cc610913d9fac0051923d7fa052ee21565000000a080fa3700000000c0c0e7408cc9018cc901055953706f74aeb5de3600000000c0c0e7408ec9018cc901066e6574657979aab6b04300000000e0bee74090c90190c9010433577177eec9864b0000000020bee74092c90192c901096a697869616e677775f2e7a3330000000000bee74094c90194c901095975416e5f73746172a0bddf2b00000000e0bde74096c90196c90110415745534f4d457361756365323534308ee1c71a00000000",
+      "ascii": "..a.......#......e......7.......@.......YSpot...6.......@.......neteyy...C.......@.......3Wqw...K.... ..@.......jixiangwu...3.......@.......YuAn_star...+.......@.......AWESOMEsauce2540........",
+      "truncated": true,
+      "file": "adventure2_live_primary.raw"
+    },
+    "0x0d1ca89f": {
+      "msgId": "0x0d1ca89f",
+      "len": 31,
+      "hex": "03031b0a3618616476656e74757265706f7274616c5f7475746f7269616c0f",
+      "ascii": "....6.adventureportal_tutorial.",
+      "truncated": false,
+      "file": "adventure2_live_primary.raw"
+    },
+    "0x00292a4a": {
+      "msgId": "0x00292a4a",
+      "len": 3,
+      "hex": "0a5f0f",
+      "ascii": "._.",
+      "truncated": false,
+      "file": "adventure_aux.raw"
+    },
+    "0x08380fe1": {
+      "msgId": "0x08380fe1",
+      "len": 29,
+      "hex": "02ffff073e0f2451756573745f436f6d706c6574654e0523494e464f0f",
+      "ascii": "....>.$Quest_CompleteN.#INFO.",
+      "truncated": false,
+      "file": "hub_live_primary.raw"
+    }
+  }
+}
