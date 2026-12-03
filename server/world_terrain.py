@@ -13,6 +13,7 @@ world_terrain.py — Trove 私服自主程序化地形生成与 AOI 动态区块
 import array
 import base64
 import concurrent.futures
+import glob
 import gzip
 import hashlib
 import json
@@ -1082,6 +1083,11 @@ def _terrace_height(h_float: float, step: float = 3.0, sharpness: float = 0.65) 
     return q * s + st * s
 
 
+def _world_structures_part_paths() -> list[str]:
+    """Return sorted multi-part gzip chunks for `world_structures.json.gz.part*`."""
+    return sorted(glob.glob(f"{_DEFAULT_STRUCT_PATH}.part*"))
+
+
 def _world_structures_cache_info(cn_mode: bool) -> tuple[str, str, tuple]:
     """Return `(cache_path, recipe_path, sig)` for cached offline structures + recipe dungeons."""
     data_dir = os.path.dirname(_DEFAULT_STRUCT_PATH)
@@ -1090,8 +1096,9 @@ def _world_structures_cache_info(cn_mode: bool) -> tuple[str, str, tuple]:
     tag = "cn1044" if cn_mode else "intl461"
     cache_path = os.path.join(data_dir, f"world_structures_cache_{tag}.pkl")
     custom_flag = (os.environ.get("TROVE_CUSTOM_DESIGNS", "1") == "1")
+    struct_sources = [_DEFAULT_STRUCT_PATH] if os.path.isfile(_DEFAULT_STRUCT_PATH) else _world_structures_part_paths()
     sig_files = []
-    for p in (_DEFAULT_STRUCT_PATH, recipe_path, designs_path):
+    for p in (*struct_sources, recipe_path, designs_path):
         if os.path.isfile(p):
             st = os.stat(p)
             sig_files.append((os.path.basename(p), st.st_size, st.st_mtime_ns))
@@ -1192,9 +1199,16 @@ def _get_world_structures() -> dict:
             "deco": {},
         }
         try:
+            raw = None
             if os.path.isfile(_DEFAULT_STRUCT_PATH):
                 with gzip.open(_DEFAULT_STRUCT_PATH, "rb") as f:
                     raw = json.loads(f.read().decode("utf-8"))
+            else:
+                part_paths = _world_structures_part_paths()
+                if part_paths:
+                    raw_gz = b"".join(open(pp, "rb").read() for pp in part_paths)
+                    raw = json.loads(gzip.decompress(raw_gz).decode("utf-8"))
+            if raw is not None:
 
                 for d in raw.get("captured_dungeons", []):
                     rec = _decode_captured_dungeon_entry(d, cn_mode)
