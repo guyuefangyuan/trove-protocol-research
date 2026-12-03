@@ -1,0 +1,158 @@
+{
+  "default_world": "hub_live",
+  "available_worlds": {
+    "hub_live": {
+      "name_zh": "实测真官服主城广场",
+      "port": 37012,
+      "terrain_mode": "hybrid_hub",
+      "biome": "hub_outer",
+      "primary_file": "world_assets/adventure2_live_primary.raw",
+      "aux_file": "world_assets/adventure2_live_aux.raw;world_assets_scraped/world_stream_37025.raw",
+      "description": "官服全量抓包主城广场 + 无缝程序化秋景外域扩展（含完整主城建筑、NPC 商人、AI 玩家与外围野生怪物）"
+    },
+    "hub": {
+      "name_zh": "中央主城大厅",
+      "port": 37017,
+      "terrain_mode": "raw",
+      "biome": "hub",
+      "primary_file": "world_assets/hub_primary.raw",
+      "aux_file": "world_assets/hub_aux.raw",
+      "description": "经典中央主城大厅广场，全量设施就绪，脚下已注入坚实基底"
+    },
+    "adv_live": {
+      "name_zh": "断裂高地 (主世界)",
+      "port": 37021,
+      "terrain_mode": "hybrid_world",
+      "biome": "highlands",
+      "primary_file": "world_assets/adventure_live_primary.raw",
+      "aux_file": "world_assets_scraped/world_20261122_uber7_37029.raw",
+      "description": "官服实测 Prime 多生态冒险大世界（高地/晶洞/丛林等无缝延伸）"
+    },
+    "adventure": {
+      "name_zh": "中世纪高原 (新手)",
+      "port": 37020,
+      "terrain_mode": "hybrid_world",
+      "biome": "highlands",
+      "primary_file": "world_assets/adventure_primary.raw",
+      "aux_file": "world_assets_scraped/world_20261122_novice_37030.raw",
+      "description": "官服实测新手冒险界（纯正中世纪高原生态与城堡地牢）"
+    },
+    "tundra": {
+      "name_zh": "永冻界",
+      "port": 37030,
+      "terrain_mode": "proc",
+      "biome": "tundra",
+      "primary_file": "world_assets/adventure_live_primary.raw",
+      "aux_file": "",
+      "description": "冰霜雪原、冰川峡谷与霜精哨所生态世界"
+    },
+    "jurassic": {
+      "name_zh": "侏罗纪丛林",
+      "port": 37031,
+      "terrain_mode": "proc",
+      "biome": "jurassic",
+      "primary_file": "world_assets/adventure_live_primary.raw",
+      "aux_file": "",
+      "description": "远古原始密林、沼泽树冠与恐龙巨兽生态世界"
+    },
+    "dragonfire": {
+      "name_zh": "龙火山峰",
+      "port": 37022,
+      "terrain_mode": "proc",
+      "biome": "dragonfire",
+      "primary_file": "world_assets/adventure_live_primary.raw",
+      "aux_file": "",
+      "description": "炽热火山玄武岩尖峰、岩浆深潭与暗金矿脉生态世界"
+    },
+    "candoria": {
+      "name_zh": "糖果世界",
+      "port": 37023,
+      "terrain_mode": "proc",
+      "biome": "candoria",
+      "primary_file": "world_assets/adventure_live_primary.raw",
+      "aux_file": "",
+      "description": "棉花糖草地、条纹巨型棒棒糖、糖霜蛋糕山与巧克力河流"
+    },
+    "neoncity": {
+      "name_zh": "霓虹城",
+      "port": 37024,
+      "terrain_mode": "proc",
+      "biome": "neoncity",
+      "primary_file": "world_assets/adventure_live_primary.raw",
+      "aux_file": "",
+      "description": "赛博霓虹都市、全息天塔与电路矩阵网格生态世界"
+    },
+    "adv2_live": {
+      "name_zh": "妖精森林",
+      "port": 37025,
+      "terrain_mode": "hybrid_world",
+      "biome": "faeforest",
+      "primary_file": "world_assets/adventure_live_primary.raw",
+      "aux_file": "world_assets_scraped/world_20261122_uber8_37024.raw",
+      "description": "奇幻发光巨型蘑菇、翡翠苔原与秘境树林生态世界（抓包+混合设计）"
+    },
+    "cursedvale": {
+      "name_zh": "诅咒峡谷",
+      "port": 37026,
+      "terrain_mode": "proc",
+      "biome": "cursedvale",
+      "primary_file": "world_assets/adventure_live_primary.raw",
+      "aux_file": "",
+      "description": "哥特紫岩山谷、南瓜灯、枯萎古树与荧光沼泽地宫"
+    },
+    "desert": {
+      "name_zh": "沙漠边境",
+      "port": 37027,
+      "terrain_mode": "proc",
+      "biome": "desert",
+      "primary_file": "world_assets/adventure_live_primary.raw",
+      "aux_file": "",
+      "description": "金色沙丘、赤岩平顶山台地、仙人掌与沙漠绿洲"
+    },
+    "spires": {
+      "name_zh": "蓬丘仙境",
+      "port": 37028,
+      "terrain_mode": "proc",
+      "biome": "spires",
+      "primary_file": "world_assets/adventure_live_primary.raw",
+      "aux_file": "",
+      "description": "东方喀斯特石灰岩峻峰、樱花草甸、盘龙古刹与红金宝塔"
+    },
+    "geode": {
+      "name_zh": "晶洞地表",
+      "port": 37029,
+      "terrain_mode": "hybrid_world",
+      "biome": "geode",
+      "primary_file": "world_assets/adventure_live_primary.raw",
+      "aux_file": "world_assets_scraped/world_20261122_geode_37019.raw",
+      "description": "官服实测晶洞地表秘境（Cerise 沙海与发光晶簇无缝延伸）"
+    },
+    "club": {
+      "name_zh": "公会领地与自建家园",
+      "port": 37014,
+      "terrain_mode": "proc",
+      "biome": "club",
+      "primary_file": "world_assets/club_primary.raw",
+      "aux_file": "",
+      "description": "公会大理石庭院空岛、樱花林与蔚蓝环礁湖自建家园"
+    },
+    "shadow": {
+      "name_zh": "暗影海岸",
+      "port": 37011,
+      "terrain_mode": "hybrid_world",
+      "biome": "shadow",
+      "primary_file": "world_assets/shadow_primary.raw",
+      "aux_file": "world_assets_scraped/world_20261122_everdark_37033.raw",
+      "description": "暗影永夜海岸（黑曜尖塔大教堂与永夜Boss）"
+    },
+    "drowned": {
+      "name_zh": "浸没世界",
+      "port": 37002,
+      "terrain_mode": "proc",
+      "biome": "drowned",
+      "primary_file": "world_assets/adventure_live_primary.raw",
+      "aux_file": "",
+      "description": "海盗礁石群岛、珊瑚沉船灯塔与深海鲨鱼秘境"
+    }
+  }
+}
